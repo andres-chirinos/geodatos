@@ -13,7 +13,7 @@ sources:
     title: "Evaluador de capas (evaluar/actualizar.py)"
 generated:
   by: "geodatos-odkn/0.1.0"
-  at: "2026-12-12T00:00:00Z"
+  at: "2026-12-13T00:00:00Z"
 x-odkn:
   class: "generic"
   relations:

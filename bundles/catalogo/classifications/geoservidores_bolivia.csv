@@ -1,5 +1,5 @@
 code,geoserver,label,ows,wms,wfs,publicado,datasets_archivados,bundles
-abt_geo,abt.geo,GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra,https://geo.abt.gob.bo/geoserver/ows,true,true,true,657,abt_geo_01;abt_geo_02
+abt_geo,abt.geo,GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra,https://geo.abt.gob.bo/geoserver/ows,true,true,true,658,abt_geo_01;abt_geo_02
 aceaa_frutos_amazonicos,aceaa.frutos_amazonicos,Observatorio de Frutos Amazónicos de la Asociación Boliviana Para la Investigación y Conservación de Ecosistemas Andino Amazónicos (ACEAA - Conservación Amazónica),https://geo.frutosamazonicos.org.bo/geoserver/ows,true,true,false,0,
 aetn_generacion_distribuida,aetn.generacion_distribuida,Sistema de información de plantas de generación distribuida de la Autoridad de Fiscalización de Electricidad y Energía Nuclear,https://rpx.aetn.gob.bo/geoserver/ows,false,false,false,0,
 aetn_mapas,aetn.mapas,Mapas de la Autoridad de Fiscalización de Electricidad y Energía Nuclear,https://mapas.aetn.gob.bo/geoserver/ows,false,false,true,5,aetn_mapas

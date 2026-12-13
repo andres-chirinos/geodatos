@@ -32,6 +32,7 @@ Total en este bundle: 450 datasets.
 - [import_lp249_1795785700674](abt_import_lp249_1795785700674.md) (`abt:import_lp249_1795785700674`)
 - [import_lp252_1795790107768](abt_import_lp252_1795790107768.md) (`abt:import_lp252_1795790107768`)
 - [import_lp286_1796270849097](abt_import_lp286_1796270849097.md) (`abt:import_lp286_1796270849097`)
+- [import_lucia_rodal_8432](abt_import_lucia_rodal_8432.md) (`abt:import_lucia_rodal_8432`)
 - [import_margarita_rodal_8361](abt_import_margarita_rodal_8361.md) (`abt:import_margarita_rodal_8361`)
 - [import_new_bosque_102_wgs_7486](abt_import_new_bosque_102_wgs_7486.md) (`abt:import_new_bosque_102_wgs_7486`)
 - [import_pdm_19](abt_import_pdm_19.md) (`abt:import_pdm_19`)
@@ -451,4 +452,3 @@ Total en este bundle: 450 datasets.
 - [predio_65ac370c](abt_predio_65ac370c.md) (`abt:predio_65ac370c`)
 - [predio_65ee3a81](abt_predio_65ee3a81.md) (`abt:predio_65ee3a81`)
 - [predio_680398eb](abt_predio_680398eb.md) (`abt:predio_680398eb`)
-- [predio_6a3f54ce](abt_predio_6a3f54ce.md) (`abt:predio_6a3f54ce`)

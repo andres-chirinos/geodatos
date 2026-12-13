@@ -1,7 +1,7 @@
 ---
 okf_version: "0.3"
 title: "Catálogo Federado de Datos Geográficos de Bolivia (ODKN)"
-description: "Hub federado ODKN v0.4 / OKF v0.3 que articula 52 geoservidores, 40 bundles hermanos y 9430 datasets vectoriales de Bolivia."
+description: "Hub federado ODKN v0.4 / OKF v0.3 que articula 52 geoservidores, 40 bundles hermanos y 9431 datasets vectoriales de Bolivia."
 license: "CC0-1.0"
 x-odkn:
   base_uri: "https://andres-chirinos.github.io/geodatos/odkn/catalogo/"
@@ -21,7 +21,7 @@ x-odkn:
 
 # Catálogo Federado de Datos Geográficos de Bolivia (ODKN)
 
-Bundle raíz del catálogo federado ODKN v0.4 / OKF v0.3 para `geodatos`. Agrupa los 4 planos de conocimiento y enlaza 40 bundles hermanos con 9,430 datasets vectoriales archivados.
+Bundle raíz del catálogo federado ODKN v0.4 / OKF v0.3 para `geodatos`. Agrupa los 4 planos de conocimiento y enlaza 40 bundles hermanos con 9,431 datasets vectoriales archivados.
 
 ## Planos del catálogo
 
@@ -36,7 +36,7 @@ Bundle raíz del catálogo federado ODKN v0.4 / OKF v0.3 para `geodatos`. Agrupa
 ## Bundles hermanos registrados
 
 - `abt_geo_01` (`abt.geo`): 450 datasets — [`https://andres-chirinos.github.io/geodatos/odkn/abt_geo_01/`](https://andres-chirinos.github.io/geodatos/odkn/abt_geo_01/)
-- `abt_geo_02` (`abt.geo`): 207 datasets — [`https://andres-chirinos.github.io/geodatos/odkn/abt_geo_02/`](https://andres-chirinos.github.io/geodatos/odkn/abt_geo_02/)
+- `abt_geo_02` (`abt.geo`): 208 datasets — [`https://andres-chirinos.github.io/geodatos/odkn/abt_geo_02/`](https://andres-chirinos.github.io/geodatos/odkn/abt_geo_02/)
 - `aetn_mapas` (`aetn.mapas`): 5 datasets — [`https://andres-chirinos.github.io/geodatos/odkn/aetn_mapas/`](https://andres-chirinos.github.io/geodatos/odkn/aetn_mapas/)
 - `cobija_siscat` (`cobija.siscat`): 15 datasets — [`https://andres-chirinos.github.io/geodatos/odkn/cobija_siscat/`](https://andres-chirinos.github.io/geodatos/odkn/cobija_siscat/)
 - `colcapirhua_geoportal` (`colcapirhua.geoportal`): 28 datasets — [`https://andres-chirinos.github.io/geodatos/odkn/colcapirhua_geoportal/`](https://andres-chirinos.github.io/geodatos/odkn/colcapirhua_geoportal/)

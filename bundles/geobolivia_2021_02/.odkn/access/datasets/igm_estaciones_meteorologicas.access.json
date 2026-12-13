@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/igm_estaciones_meteorologicas",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/igm.ESTACIONES_METEOROLOGICAS/igm:ESTACIONES_METEOROLOGICAS.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 115112
+    }
+  ]
+}

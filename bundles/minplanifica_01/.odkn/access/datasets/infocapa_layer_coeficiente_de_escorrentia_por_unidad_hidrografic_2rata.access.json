@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/infocapa_layer_coeficiente_de_escorrentia_por_unidad_hidrografic_2rata",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_minplanifica_infocapa_layer_coeficiente_de_escorrentia_por_unidad_hidrografic_2rata/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 24943709,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/infocapa_layer_coeficiente_de_escorrentia_por_unidad_hidrografic_2rata/datapackage.json"
+    }
+  ]
+}

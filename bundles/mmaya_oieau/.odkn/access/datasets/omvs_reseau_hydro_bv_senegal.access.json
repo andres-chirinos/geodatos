@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/omvs_reseau_hydro_bv_senegal",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_mmaya_oieau_omvs_reseau_hydro_bv_senegal/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 53098,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_oieau/omvs_reseau_hydro_bv_senegal/datapackage.json"
+    }
+  ]
+}

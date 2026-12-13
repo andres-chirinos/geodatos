@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/infocapa_layer_capacidad_del_uso_mayor_de_la_tierra_8d3je",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  }
+}

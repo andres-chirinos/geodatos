@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/infocapa_layer_piscinas_de_evaporacion_mhe_pp8tji",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  }
+}

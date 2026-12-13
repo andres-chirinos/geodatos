@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/gobmunicipal_casa_cambio_lpz_2019",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_GobMunicipal.Casa_Cambio_Lpz_2019/GobMunicipal:Casa_Cambio_Lpz_2019.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 8460
+    }
+  ]
+}

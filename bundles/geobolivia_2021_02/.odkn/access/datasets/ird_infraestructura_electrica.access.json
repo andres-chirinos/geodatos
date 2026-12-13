@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/ird_infraestructura_electrica",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/ird.infraestructura_electrica/ird:infraestructura_electrica.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 25832
+    }
+  ]
+}

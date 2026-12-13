@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/mdmaya_proyecto_cuencas_planes_directores",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_mdmaya.Proyecto_Cuencas_Planes_Directores/mdmaya:Proyecto_Cuencas_Planes_Directores.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 5736562
+    }
+  ]
+}

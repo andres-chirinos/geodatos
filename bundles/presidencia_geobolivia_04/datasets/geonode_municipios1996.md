@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Mapa de limites municipales de Bolivia_ 1996"
+description: "El mapa define 311 municipios en que se divide el territorio nacional, estas unidades politico-administrativas corresponden al tercer nivel de división administrativa en Bolivia, que mediante agrupación conforman las provincias. Publicado en 2008 por el Centro de Análisis Espacial IE - UMSA y poste…"
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "presidencia_geobolivia"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_municipios1996"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_municipios1996)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_municipios1996/metadata.json"
+    title: "Metadatos de geonode:municipios1996 en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_municipios1996/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-08-30T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Mapa de limites municipales de Bolivia_ 1996"
+    alt_label:
+      - "geonode:municipios1996"
+      - "geodatosbolivia_presidencia_geobolivia_geonode_municipios1996"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_municipios1996/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 2519224
+      sha256: "309706831d07ea2a537bcdbdc8e2782822988f58bab1f764947b7fb3abb7960c"
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_municipios1996/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 7406472
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_municipios1996/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 731427
+      sha256: "2ce9f56260bd113f52a21093873dbe9ecf532a7bbc060db733c41110ea2e3334"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/presidencia_geobolivia.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_municipios1996/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_municipios1996/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_municipios1996/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-69.649732, -22.902938, -57.45065, -9.665572]
+---
+
+# Mapa de limites municipales de Bolivia_ 1996
+
+El mapa define 311 municipios en que se divide el territorio nacional, estas unidades politico-administrativas corresponden al tercer nivel de división administrativa en Bolivia, que mediante agrupación conforman las provincias. Publicado en 2008 por el Centro de Análisis Espacial IE - UMSA y posteriormente por la Universidad de Texas, en base a información del último censo del Instituto Nacional de Estadísticas (INE) del periodo 1992-1996.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:municipios1996`[^metadata]
+- **Fuente:** [GeoBolivia en Presidencia](../services/presidencia_geobolivia.md)
+- **Ítem Archive.org:** [`geodatosbolivia_presidencia_geobolivia_geonode_municipios1996`](https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_municipios1996)[^archive]
+- **Fecha de archivado:** `2026-08-30`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 312
+- **Extensión WGS84:** `[-69.649732, -22.902938, -57.45065, -9.665572]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_municipios1996/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_municipios1996) (`https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_municipios1996`).
+[^metadata]: Metadatos de geonode:municipios1996 en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_municipios1996/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_municipios1996/datapackage.json`).

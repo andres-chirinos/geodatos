@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Viviendas Concluidas por Departamento Gestión 2014_ Bolivia"
+description: "Información geográfica que identifica un total de 12.262 viviendas concluidas por departamento en la gestión 2014 en el territorio nacional, el departamento de La Paz tiene mayor número de viviendas construidas, este proyecto mejora la calidad de vida de la población boliviana. Fuente Agencia Estat…"
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "presidencia_geobolivia"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_viviendas_dpto2014/metadata.json"
+    title: "Metadatos de geonode:viviendas_dpto2014 en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_viviendas_dpto2014/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-08-30T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Viviendas Concluidas por Departamento Gestión 2014_ Bolivia"
+    alt_label:
+      - "geonode:viviendas_dpto2014"
+      - "geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 4139488
+      sha256: "99e270a5b806f8d7571b455decf81d4fd1a3add911f45d126c1eca075b7b87ca"
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 9084184
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 439501
+      sha256: "5ad8f1369dc9ead0ba06419bc4bd3047656951498a99af35c67f8bb6f91d3088"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/presidencia_geobolivia.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_viviendas_dpto2014/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_viviendas_dpto2014/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_viviendas_dpto2014/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-69.644827, -22.906568, -57.454433, -9.669633]
+---
+
+# Viviendas Concluidas por Departamento Gestión 2014_ Bolivia
+
+Información geográfica que identifica un total de 12.262 viviendas concluidas por departamento en la gestión 2014 en el territorio nacional, el departamento de La Paz tiene mayor número de viviendas construidas, este proyecto mejora la calidad de vida de la población boliviana. Fuente Agencia Estatal de Vivienda.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:viviendas_dpto2014`[^metadata]
+- **Fuente:** [GeoBolivia en Presidencia](../services/presidencia_geobolivia.md)
+- **Ítem Archive.org:** [`geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014`](https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014)[^archive]
+- **Fecha de archivado:** `2026-08-30`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 14
+- **Extensión WGS84:** `[-69.644827, -22.906568, -57.454433, -9.669633]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_viviendas_dpto2014/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014) (`https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_viviendas_dpto2014`).
+[^metadata]: Metadatos de geonode:viviendas_dpto2014 en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_viviendas_dpto2014/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_viviendas_dpto2014/datapackage.json`).

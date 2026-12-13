@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/infospie_layer_red_hidrica_secundaria_municipio_de_camiri_ptdi_kkr48f",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_planificacion_geoinfo_infospie_layer_red_hidrica_secundaria_municipio_d_f06d062d82da/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 863353,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geoinfo/infospie_layer_red_hidrica_secundaria_municipio_de_camiri_ptdi_kkr48f/datapackage.json"
+    }
+  ]
+}

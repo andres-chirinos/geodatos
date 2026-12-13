@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/infospie_layer_calidad_de_agua_en_rios_plan_director_de_la_cuenc_wx9bqh",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_planificacion_geoinfo_infospie_layer_calidad_de_agua_en_rios_plan_direc_e796435515f0/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 8687,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geoinfo/infospie_layer_calidad_de_agua_en_rios_plan_director_de_la_cuenc_wx9bqh/datapackage.json"
+    }
+  ]
+}

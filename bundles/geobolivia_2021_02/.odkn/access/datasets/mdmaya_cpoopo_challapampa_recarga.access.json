@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/mdmaya_cpoopo_challapampa_recarga",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/mdmaya.CPoopo_challapampa_recarga/mdmaya:CPoopo_challapampa_recarga.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 159718
+    }
+  ]
+}

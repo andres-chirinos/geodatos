@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Embajadas"
+description: "Capa vectorial sit:embajadas de Sistema de Información Territorial del Gobierno Autónomo Municipal de La Paz (alternativo) archivada en Archive.org."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "lapaz_sit_alt"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_lapaz_sit_alt_sit_embajadas"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_lapaz_sit_alt_sit_embajadas)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/lapaz_sit_alt/sit_embajadas/metadata.json"
+    title: "Metadatos de sit:embajadas en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/lapaz_sit_alt/sit_embajadas/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-08-05T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Embajadas"
+    alt_label:
+      - "sit:embajadas"
+      - "geodatosbolivia_lapaz_sit_alt_sit_embajadas"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_lapaz_sit_alt_sit_embajadas/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 4939
+      sha256: "12684e48853c66f285382ab602058a3b51bbbf7a1feebdf3743e0c259d750868"
+    - ref: "https://archive.org/download/geodatosbolivia_lapaz_sit_alt_sit_embajadas/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 8306
+    - ref: "https://archive.org/download/geodatosbolivia_lapaz_sit_alt_sit_embajadas/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 18201
+      sha256: "b601d9d550346f0bba6a348a064d6986b3677ea7f6d9290f9ef4af1225542af9"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/lapaz_sit_alt.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/lapaz_sit_alt/sit_embajadas/collection.json"
+      format: "application/json"
+      publisher:
+        name: "Sistema de Información Territorial del Gobierno Autónomo Municipal de La Paz (alternativo)"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/lapaz_sit_alt/sit_embajadas/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "Sistema de Información Territorial del Gobierno Autónomo Municipal de La Paz (alternativo)"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/lapaz_sit_alt/sit_embajadas/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-68.129984, -16.544958, -68.080659, -16.50737]
+---
+
+# Embajadas
+
+Capa vectorial sit:embajadas de Sistema de Información Territorial del Gobierno Autónomo Municipal de La Paz (alternativo) archivada en Archive.org.
+
+## Ficha técnica
+
+- **Capa original:** `sit:embajadas`[^metadata]
+- **Fuente:** [Sistema de Información Territorial del Gobierno Autónomo Municipal de La Paz (alternativo)](../services/lapaz_sit_alt.md)
+- **Ítem Archive.org:** [`geodatosbolivia_lapaz_sit_alt_sit_embajadas`](https://archive.org/details/geodatosbolivia_lapaz_sit_alt_sit_embajadas)[^archive]
+- **Fecha de archivado:** `2026-08-05`
+- **EPSG declarado:** `EPSG:32719`
+- **Número de entidades:** 21
+- **Extensión WGS84:** `[-68.129984, -16.544958, -68.080659, -16.50737]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/lapaz_sit_alt/sit_embajadas/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_lapaz_sit_alt_sit_embajadas) (`https://archive.org/details/geodatosbolivia_lapaz_sit_alt_sit_embajadas`).
+[^metadata]: Metadatos de sit:embajadas en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/lapaz_sit_alt/sit_embajadas/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/lapaz_sit_alt/sit_embajadas/datapackage.json`).

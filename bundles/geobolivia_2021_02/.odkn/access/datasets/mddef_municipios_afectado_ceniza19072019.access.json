@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/mddef_municipios_afectado_ceniza19072019",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_mddef.Municipios_Afectado_Ceniza19072019/mddef:Municipios_Afectado_Ceniza19072019.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 106656
+    }
+  ]
+}

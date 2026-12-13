@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/mddep_xi_juegos_sudamericanos_2018",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/mddep.XI_juegos_sudamericanos_2018/mddep:XI_juegos_sudamericanos_2018.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 15354
+    }
+  ]
+}

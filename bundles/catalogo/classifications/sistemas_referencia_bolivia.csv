@@ -1,0 +1,6 @@
+code,epsg_code,label,zone,units,usage_in_geodatos
+4326,EPSG:4326,WGS 84 geográfico,Global,grados,"CRS canónico de salida para GeoParquet, GeoJSON y extensiones STAC/ODKN."
+32719,EPSG:32719,WGS 84 / UTM zona 19S,"Oeste de Bolivia (La Paz, Oruro, Potosí, Pando occidental)",metros,Zona UTM candidata en la inferencia de CRS para coordenadas métricas occidentales.
+32720,EPSG:32720,WGS 84 / UTM zona 20S,"Centro de Bolivia (Cochabamba, Chuquisaca, Tarija, Beni, Santa Cruz oeste)",metros,Zona UTM predominante en la inferencia de CRS para cobertura central boliviana.
+32721,EPSG:32721,WGS 84 / UTM zona 21S,"Este de Bolivia (Santa Cruz oriental, Pantanal)",metros,Zona UTM candidata para capas proyectadas en el oriente boliviano.
+3857,EPSG:3857,WGS 84 / Pseudo-Mercator,Global web,metros,CRS detectado en servicios web y utilizado para teselación vectorial PMTiles.

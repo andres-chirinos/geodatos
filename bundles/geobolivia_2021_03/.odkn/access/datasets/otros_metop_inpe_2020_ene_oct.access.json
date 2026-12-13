@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/otros_metop_inpe_2020_ene_oct",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/otros.METOP_INPE_2020_ENE_OCT/otros:METOP_INPE_2020_ENE_OCT.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 7323360
+    }
+  ]
+}

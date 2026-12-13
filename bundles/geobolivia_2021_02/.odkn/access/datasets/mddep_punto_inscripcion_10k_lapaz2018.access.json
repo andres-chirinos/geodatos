@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/mddep_punto_inscripcion_10k_lapaz2018",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_mddep.Punto_Inscripcion_10K_LaPaz2018/mddep:Punto_Inscripcion_10K_LaPaz2018.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 1777
+    }
+  ]
+}

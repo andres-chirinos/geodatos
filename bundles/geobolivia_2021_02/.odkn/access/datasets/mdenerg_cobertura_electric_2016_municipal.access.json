@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/mdenerg_cobertura_electric_2016_municipal",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/mdenerg.Cobertura_Electric_2016_Municipal/mdenerg:Cobertura_Electric_2016_Municipal.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 23116496
+    }
+  ]
+}

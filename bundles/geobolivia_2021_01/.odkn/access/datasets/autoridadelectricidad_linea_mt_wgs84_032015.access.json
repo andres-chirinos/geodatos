@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/autoridadelectricidad_linea_mt_wgs84_032015",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_autoridadelectricidad.LINEA_MT_WGS84_032015/autoridadelectricidad:LINEA_MT_WGS84_032015.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 109074535
+    }
+  ]
+}

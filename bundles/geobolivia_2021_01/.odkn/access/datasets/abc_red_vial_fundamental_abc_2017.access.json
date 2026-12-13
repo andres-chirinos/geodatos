@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/abc_red_vial_fundamental_abc_2017",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_abc.Red_Vial_Fundamental_ABC_2017/abc:Red_Vial_Fundamental_ABC_2017.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 29125249
+    }
+  ]
+}

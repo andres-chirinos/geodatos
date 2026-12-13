@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Plan Director de la Cuenca Katari y Lago Menor del Titicaca - Poblaciones_ Bolivia"
+description: "El mapa muestra las poblaciones (comunidades) que se localizan en el área de intervención de la Cuenca Katari y Lago Menor del Titicaca, información recopilada del censo de población y vivienda INE 2012. Dato del Viceministerio de Recursos Hídricos y Riego agosto 2017."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "presidencia_geobolivia"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_ckylmt_poblacion/metadata.json"
+    title: "Metadatos de geonode:ckylmt_poblacion en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_ckylmt_poblacion/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-08-29T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Plan Director de la Cuenca Katari y Lago Menor del Titicaca - Poblaciones_ Bolivia"
+    alt_label:
+      - "geonode:ckylmt_poblacion"
+      - "geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 39999
+      sha256: "67d6c0bbdf6c6f214f6b866aaa329d75e995f9c731e8e5a215851a3bb81ecd5f"
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 226213
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 52680
+      sha256: "f07848e6c1eddd6176002f9e42fe446054ac018f894ad11345e842c54be75cdd"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/presidencia_geobolivia.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_ckylmt_poblacion/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_ckylmt_poblacion/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_ckylmt_poblacion/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-69.205479, -17.051133, -68.088832, -15.988088]
+---
+
+# Plan Director de la Cuenca Katari y Lago Menor del Titicaca - Poblaciones_ Bolivia
+
+El mapa muestra las poblaciones (comunidades) que se localizan en el área de intervención de la Cuenca Katari y Lago Menor del Titicaca, información recopilada del censo de población y vivienda INE 2012. Dato del Viceministerio de Recursos Hídricos y Riego agosto 2017.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:ckylmt_poblacion`[^metadata]
+- **Fuente:** [GeoBolivia en Presidencia](../services/presidencia_geobolivia.md)
+- **Ítem Archive.org:** [`geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion`](https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion)[^archive]
+- **Fecha de archivado:** `2026-08-29`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 584
+- **Extensión WGS84:** `[-69.205479, -17.051133, -68.088832, -15.988088]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_ckylmt_poblacion/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion) (`https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_ckylmt_poblacion`).
+[^metadata]: Metadatos de geonode:ckylmt_poblacion en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_ckylmt_poblacion/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_ckylmt_poblacion/datapackage.json`).

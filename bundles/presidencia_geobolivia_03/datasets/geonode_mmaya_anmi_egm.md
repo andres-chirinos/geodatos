@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Área Natural de Manejo Integrado El Gran Manupare - GAM Sena"
+description: "Información geográfica Área Natural de Manejo Integrado El Gran Manupare, creada mediante Ley Municipal Autonómica 009/2023 de fecha 19 de diciembre de 2023, ubicada en la jurisdicción del municipio de Sena del departamento de Pando."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "presidencia_geobolivia"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_mmaya_anmi_egm/metadata.json"
+    title: "Metadatos de geonode:mmaya_anmi_egm en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_mmaya_anmi_egm/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-08-29T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Área Natural de Manejo Integrado El Gran Manupare - GAM Sena"
+    alt_label:
+      - "geonode:mmaya_anmi_egm"
+      - "geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 14770
+      sha256: "02cb0333148a64e21b5731b8b5fa2e9a67153e82be55a70574ce5f521321381c"
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 32435
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 25635
+      sha256: "54f651e0dbcded494247a8f8b3f42c7b65ff9a42230ba7023085dbba05d69694"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/presidencia_geobolivia.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_mmaya_anmi_egm/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_mmaya_anmi_egm/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_mmaya_anmi_egm/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-67.996262, -12.283929, -67.112193, -11.46668]
+---
+
+# Área Natural de Manejo Integrado El Gran Manupare - GAM Sena
+
+Información geográfica Área Natural de Manejo Integrado El Gran Manupare, creada mediante Ley Municipal Autonómica 009/2023 de fecha 19 de diciembre de 2023, ubicada en la jurisdicción del municipio de Sena del departamento de Pando.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:mmaya_anmi_egm`[^metadata]
+- **Fuente:** [GeoBolivia en Presidencia](../services/presidencia_geobolivia.md)
+- **Ítem Archive.org:** [`geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm`](https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm)[^archive]
+- **Fecha de archivado:** `2026-08-29`
+- **EPSG declarado:** `EPSG:32719`
+- **Número de entidades:** 1
+- **Extensión WGS84:** `[-67.996262, -12.283929, -67.112193, -11.46668]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_mmaya_anmi_egm/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm) (`https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_mmaya_anmi_egm`).
+[^metadata]: Metadatos de geonode:mmaya_anmi_egm en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_mmaya_anmi_egm/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_mmaya_anmi_egm/datapackage.json`).

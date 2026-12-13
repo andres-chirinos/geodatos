@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/infocapa_layer_distribucion_de_la_pobreza_del_municip_r7p4r",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_minplanifica_infocapa_layer_distribucion_de_la_pobreza_del_municip_r7p4r/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 941038,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/infocapa_layer_distribucion_de_la_pobreza_del_municip_r7p4r/datapackage.json"
+    }
+  ]
+}

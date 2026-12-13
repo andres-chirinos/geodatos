@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/gobdepartamento_lp_vi_isotermas2000",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_GobDepartamento.lp_vi_Isotermas2000/GobDepartamento:lp_vi_Isotermas2000.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 319040
+    }
+  ]
+}

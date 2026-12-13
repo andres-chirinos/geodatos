@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/geonode_line_mt",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_mhe_geoportal_geonode_line_mt/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 4259722,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mhe_geoportal/geonode_line_mt/datapackage.json"
+    },
+    {
+      "id": "ogc-wfs",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://geoportal.mhe.gob.bo/geoserver/ows",
+      "conforms_to": "https://www.ogc.org/standards/wfs",
+      "resource_selector": "geonode:Line_MT",
+      "supported_formats": [
+        "application/json",
+        "application/gml+xml"
+      ],
+      "capabilities": [
+        "bbox-filter",
+        "pagination"
+      ],
+      "max_features_hint": 43978,
+      "read_only": true,
+      "connector_id": "ogc-wfs"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/asfaltado_calacototramo1puntos",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_lapaz_ssem_asfaltado_calacototramo1puntos/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 6711,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/lapaz_ssem/asfaltado_calacototramo1puntos/datapackage.json"
+    },
+    {
+      "id": "ogc-wfs",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://ssem.lapaz.bo/geoserver/ows",
+      "conforms_to": "https://www.ogc.org/standards/wfs",
+      "resource_selector": "asfaltado:calacototramo1puntos",
+      "supported_formats": [
+        "application/json",
+        "application/gml+xml"
+      ],
+      "capabilities": [
+        "bbox-filter",
+        "pagination"
+      ],
+      "max_features_hint": 37,
+      "read_only": true,
+      "connector_id": "ogc-wfs"
+    }
+  ]
+}

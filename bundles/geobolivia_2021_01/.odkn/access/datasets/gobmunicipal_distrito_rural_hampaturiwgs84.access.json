@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/gobmunicipal_distrito_rural_hampaturiwgs84",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_GobMunicipal.distrito_rural_hampaturiwgs84/GobMunicipal:distrito_rural_hampaturiwgs84.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 49967
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/censo_2012_e_poblaci_n_que_habla_yuqui_seg_n_municipio_2012",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_ine_idg_censo_2012_e_poblaci_n_que_habla_yuqui_seg_n_municipio_2012/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 8062673,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/ine_idg/censo_2012_e_poblaci_n_que_habla_yuqui_seg_n_municipio_2012/datapackage.json"
+    }
+  ]
+}

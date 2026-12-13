@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/udape_tasademortalidadinfantilpormilnacidosvivos1992",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_udape.TasaDeMortalidadInfantilPorMilNacidosVivos1992/udape:TasaDeMortalidadInfantilPorMilNacidosVivos1992.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 21042502
+    }
+  ]
+}

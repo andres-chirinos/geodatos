@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/gobmunicipal_otb_elalto_caneria_fuera_vivienda",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_GobMunicipal.otb_elalto_caneria_fuera_vivienda/GobMunicipal:otb_elalto_caneria_fuera_vivienda.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 814175
+    }
+  ]
+}

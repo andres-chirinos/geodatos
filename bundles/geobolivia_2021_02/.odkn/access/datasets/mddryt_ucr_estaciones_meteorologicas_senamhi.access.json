@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/mddryt_ucr_estaciones_meteorologicas_senamhi",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/mddryt.ucr_Estaciones_meteorologicas_SENAMHI/mddryt:ucr_Estaciones_meteorologicas_SENAMHI.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 121148
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/ird_manzanos_sin_recoleccion_lpea",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_ird.manzanos_sin_recoleccion_LPEA/ird:manzanos_sin_recoleccion_LPEA.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 11839728
+    }
+  ]
+}

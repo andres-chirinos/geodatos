@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/pnot_municipios_fronterizos4",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_minplanifica_pnot_municipios_fronterizos4/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 4189940
+    }
+  ]
+}

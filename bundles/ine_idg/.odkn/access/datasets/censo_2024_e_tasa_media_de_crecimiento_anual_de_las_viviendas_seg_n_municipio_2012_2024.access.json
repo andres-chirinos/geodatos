@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/censo_2024_e_tasa_media_de_crecimiento_anual_de_las_viviendas_seg_n_municipio_2012_2024",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_ine_idg_censo_2024_e_tasa_media_de_crecimiento_anual_de_las_viviendas_s_c133d3a34958/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 8052523,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/ine_idg/censo_2024_e_tasa_media_de_crecimiento_anual_de_las_viviendas_seg_n_municipio_2012_2024/datapackage.json"
+    }
+  ]
+}

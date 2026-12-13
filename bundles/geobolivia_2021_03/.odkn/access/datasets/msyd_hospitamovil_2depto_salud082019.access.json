@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/msyd_hospitamovil_2depto_salud082019",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/msyd.HospitaMovil_2Depto_Salud082019/msyd:HospitaMovil_2Depto_Salud082019.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 1286
+    }
+  ]
+}

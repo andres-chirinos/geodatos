@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/onu_st20180210_floodextent_cochabamba",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/onu.ST20180210_FloodExtent_Cochabamba/onu:ST20180210_FloodExtent_Cochabamba.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 4184652
+    }
+  ]
+}

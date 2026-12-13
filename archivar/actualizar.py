@@ -32,6 +32,7 @@ EVALUAR_DIR = ROOT_DIR / "evaluar"
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
+from archivar.catalogo_odkn import actualizar_fuente_odkn
 from archivar.componer_mapa import componer_mapa
 from archivar.crs import extensiones_validas_por_geoserver, inferir_crs
 from archivar.geoparquet import bbox_lonlat_valido, esta_normalizado, inspeccionar
@@ -1579,6 +1580,7 @@ def archivar_uno(
                 guardar_paquetes(paquetes)
                 guardar_datasets(datasets)
                 guardar_runs(runs)
+                actualizar_fuente_odkn(geoserver)
             return datasets, paquetes, runs
 
         capa = seleccionar_capa(capas, geoserver, nombre)
@@ -1607,6 +1609,7 @@ def archivar_uno(
             guardar_paquetes(paquetes)
             guardar_datasets(datasets)
             guardar_runs(runs)
+            actualizar_fuente_odkn(geoserver)
         return datasets, paquetes, runs
     except Exception as e:
         datasets = actualizar_datasets_error(datasets, geoserver, nombre, fecha)

@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/catalogo-geobolivia-2021",
+  "resources": [
+    {
+      "id": "csv-github",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/geobolivia_2021/catalogo.csv",
+      "contract_ref": "datasets/datapackage.json",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "column-projection"
+      ],
+      "max_bytes_hint": 629501
+    }
+  ]
+}

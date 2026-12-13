@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/gobmunicipal_distrito_municipal_sacaba_cba",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/GobMunicipal.distrito_municipal_Sacaba_CBA/GobMunicipal:distrito_municipal_Sacaba_CBA.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 106435
+    }
+  ]
+}

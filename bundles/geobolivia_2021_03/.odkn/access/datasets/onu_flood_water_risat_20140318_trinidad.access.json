@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/onu_flood_water_risat_20140318_trinidad",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/onu.Flood_Water_RISAT_20140318_Trinidad/onu:Flood_Water_RISAT_20140318_Trinidad.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 31716698
+    }
+  ]
+}

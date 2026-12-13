@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/grilla_geoestad_stica_censo_agropecuario_2013_cultivo_de_arroz_a_o_agr_cola_2012_2013_nivel_4",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  }
+}

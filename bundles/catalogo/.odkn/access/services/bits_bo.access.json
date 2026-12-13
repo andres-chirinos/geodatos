@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "services/bits_bo",
+  "resources": [
+    {
+      "id": "ogc-wfs",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://geoserver.bits.bo/geoserver/ows",
+      "conforms_to": "https://www.ogc.org/standards/wfs",
+      "resource_selector": "GetCapabilities",
+      "supported_formats": [
+        "application/json",
+        "application/gml+xml"
+      ],
+      "capabilities": [
+        "bbox-filter",
+        "pagination"
+      ],
+      "contract_ref": "https://geoserver.bits.bo/geoserver/ows?service=WFS&request=GetCapabilities",
+      "max_features_hint": 10000,
+      "read_only": true,
+      "connector_id": "ogc-wfs"
+    }
+  ]
+}

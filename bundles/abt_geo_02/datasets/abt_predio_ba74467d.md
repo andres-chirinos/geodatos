@@ -1,0 +1,87 @@
+---
+type: "Dataset"
+title: "predio_ba74467d"
+description: "Capa vectorial abt:predio_ba74467d de GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra archivada en Archive.org."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "abt_geo"
+  - "geoparquet"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_abt_geo_abt_predio_ba74467d"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_abt_geo_abt_predio_ba74467d)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/abt_predio_ba74467d/metadata.json"
+    title: "Metadatos de abt:predio_ba74467d en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/abt_predio_ba74467d/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-11-13T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "predio_ba74467d"
+    alt_label:
+      - "abt:predio_ba74467d"
+      - "geodatosbolivia_abt_geo_abt_predio_ba74467d"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_abt_geo_abt_predio_ba74467d/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 2473
+      sha256: "65b549f4be06f990d18302716ab643d7719b2707fa9b0a4798b6870eed33fe07"
+    - ref: "https://archive.org/download/geodatosbolivia_abt_geo_abt_predio_ba74467d/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 930
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/abt_geo.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/abt_predio_ba74467d/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/abt_predio_ba74467d/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/abt_predio_ba74467d/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-65.181678, -16.845966, -65.170356, -16.84143]
+---
+
+# predio_ba74467d
+
+Capa vectorial abt:predio_ba74467d de GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra archivada en Archive.org.
+
+## Ficha técnica
+
+- **Capa original:** `abt:predio_ba74467d`[^metadata]
+- **Fuente:** [GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra](../services/abt_geo.md)
+- **Ítem Archive.org:** [`geodatosbolivia_abt_geo_abt_predio_ba74467d`](https://archive.org/details/geodatosbolivia_abt_geo_abt_predio_ba74467d)[^archive]
+- **Fecha de archivado:** `2026-11-13`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 1
+- **Extensión WGS84:** `[-65.181678, -16.845966, -65.170356, -16.84143]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/abt_predio_ba74467d/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_abt_geo_abt_predio_ba74467d) (`https://archive.org/details/geodatosbolivia_abt_geo_abt_predio_ba74467d`).
+[^metadata]: Metadatos de abt:predio_ba74467d en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/abt_predio_ba74467d/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/abt_predio_ba74467d/datapackage.json`).

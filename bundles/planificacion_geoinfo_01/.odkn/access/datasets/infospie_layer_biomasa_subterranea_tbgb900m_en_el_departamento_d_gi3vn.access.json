@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/infospie_layer_biomasa_subterranea_tbgb900m_en_el_departamento_d_gi3vn",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_planificacion_geoinfo_infospie_layer_biomasa_subterranea_tbgb900m_en_el_341a0527c904/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 87954589
+    }
+  ]
+}

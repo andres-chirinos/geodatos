@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Subestaciones_SIN_Mar_2022"
+description: "Capa vectorial geonode:Subestaciones_SIN_Mar_2022 de Geoportal del Viceministerio de Electricidad y Energías Renovables archivada en Archive.org."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "mhe_geoportal"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mhe_geoportal/geonode_subestaciones_sin_mar_2022/metadata.json"
+    title: "Metadatos de geonode:Subestaciones_SIN_Mar_2022 en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mhe_geoportal/geonode_subestaciones_sin_mar_2022/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-04-12T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Subestaciones_SIN_Mar_2022"
+    alt_label:
+      - "geonode:Subestaciones_SIN_Mar_2022"
+      - "geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 15148
+      sha256: "ba51b53da8e783c9bff3f0b0587ff607a61f285064494349dcaf9a0e7f7914be"
+    - ref: "https://archive.org/download/geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 59025
+    - ref: "https://archive.org/download/geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 29082
+      sha256: "8d20fc3133380a06168909d98bb9849cac8cb275d9d75e04c52a684d47cd02fe"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/mhe_geoportal.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mhe_geoportal/geonode_subestaciones_sin_mar_2022/collection.json"
+      format: "application/json"
+      publisher:
+        name: "Geoportal del Viceministerio de Electricidad y Energías Renovables"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mhe_geoportal/geonode_subestaciones_sin_mar_2022/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "Geoportal del Viceministerio de Electricidad y Energías Renovables"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mhe_geoportal/geonode_subestaciones_sin_mar_2022/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-69.034084, -22.067686, -62.519399, -13.747522]
+---
+
+# Subestaciones_SIN_Mar_2022
+
+Capa vectorial geonode:Subestaciones_SIN_Mar_2022 de Geoportal del Viceministerio de Electricidad y Energías Renovables archivada en Archive.org.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:Subestaciones_SIN_Mar_2022`[^metadata]
+- **Fuente:** [Geoportal del Viceministerio de Electricidad y Energías Renovables](../services/mhe_geoportal.md)
+- **Ítem Archive.org:** [`geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022`](https://archive.org/details/geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022)[^archive]
+- **Fecha de archivado:** `2026-04-12`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 223
+- **Extensión WGS84:** `[-69.034084, -22.067686, -62.519399, -13.747522]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mhe_geoportal/geonode_subestaciones_sin_mar_2022/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022) (`https://archive.org/details/geodatosbolivia_mhe_geoportal_geonode_subestaciones_sin_mar_2022`).
+[^metadata]: Metadatos de geonode:Subestaciones_SIN_Mar_2022 en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mhe_geoportal/geonode_subestaciones_sin_mar_2022/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mhe_geoportal/geonode_subestaciones_sin_mar_2022/datapackage.json`).

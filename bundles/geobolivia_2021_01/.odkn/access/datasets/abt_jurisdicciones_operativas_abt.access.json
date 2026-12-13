@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/abt_jurisdicciones_operativas_abt",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/abt.JURISDICCIONES_OPERATIVAS_ABT/abt:JURISDICCIONES_OPERATIVAS_ABT.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 7113019
+    }
+  ]
+}

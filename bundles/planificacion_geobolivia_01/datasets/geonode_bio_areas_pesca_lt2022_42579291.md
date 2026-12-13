@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Áreas de Pesca del Lago Titicaca (2022)"
+description: "Representa la distribución de las áreas de pesca en el lago Titicaca hasta el año 2022."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "planificacion_geobolivia"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_bio_areas_pesca_lt2022_42579291/metadata.json"
+    title: "Metadatos de geonode:bio_areas_pesca_lt2022_42579291 en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_bio_areas_pesca_lt2022_42579291/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-08-04T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Áreas de Pesca del Lago Titicaca (2022)"
+    alt_label:
+      - "geonode:bio_areas_pesca_lt2022_42579291"
+      - "geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 24717
+      sha256: "e20190a3301f1258cdf65fba965db503bf52309f413566cf79f7728d16760a01"
+    - ref: "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 74340
+    - ref: "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 40358
+      sha256: "2e59a3d8667ab773e4c500ea8510fda2173c8cab6a605965fc4f7c5549f7fce5"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/planificacion_geobolivia.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_bio_areas_pesca_lt2022_42579291/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Planificación"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_bio_areas_pesca_lt2022_42579291/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Planificación"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_bio_areas_pesca_lt2022_42579291/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-69.906565, -16.593347, -68.600221, -15.443438]
+---
+
+# Áreas de Pesca del Lago Titicaca (2022)
+
+Representa la distribución de las áreas de pesca en el lago Titicaca hasta el año 2022.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:bio_areas_pesca_lt2022_42579291`[^metadata]
+- **Fuente:** [GeoBolivia en Planificación](../services/planificacion_geobolivia.md)
+- **Ítem Archive.org:** [`geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291`](https://archive.org/details/geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291)[^archive]
+- **Fecha de archivado:** `2026-08-04`
+- **EPSG declarado:** `EPSG:32719`
+- **Número de entidades:** 54
+- **Extensión WGS84:** `[-69.906565, -16.593347, -68.600221, -15.443438]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_bio_areas_pesca_lt2022_42579291/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291) (`https://archive.org/details/geodatosbolivia_planificacion_geobolivia_geonode_bio_areas_pesca_lt2022_42579291`).
+[^metadata]: Metadatos de geonode:bio_areas_pesca_lt2022_42579291 en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_bio_areas_pesca_lt2022_42579291/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_bio_areas_pesca_lt2022_42579291/datapackage.json`).

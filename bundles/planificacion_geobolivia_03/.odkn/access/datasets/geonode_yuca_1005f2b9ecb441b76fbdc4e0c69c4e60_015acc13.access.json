@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/geonode_yuca_1005f2b9ecb441b76fbdc4e0c69c4e60_015acc13",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_yuca_1005f2b9ecb441b76fbdc4e0c69c4e60_015acc13/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 673187,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_yuca_1005f2b9ecb441b76fbdc4e0c69c4e60_015acc13/datapackage.json"
+    }
+  ]
+}

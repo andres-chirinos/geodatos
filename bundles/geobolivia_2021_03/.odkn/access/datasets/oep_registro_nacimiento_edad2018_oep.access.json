@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/oep_registro_nacimiento_edad2018_oep",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_oep.Registro_Nacimiento_Edad2018_Oep/oep:Registro_Nacimiento_Edad2018_Oep.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 4566960
+    }
+  ]
+}

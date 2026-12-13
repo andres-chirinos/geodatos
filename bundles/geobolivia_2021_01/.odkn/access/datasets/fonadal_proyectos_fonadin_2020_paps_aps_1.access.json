@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/fonadal_proyectos_fonadin_2020_paps_aps_1",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_fonadal.Proyectos_Fonadin_2020_Paps_Aps_1/fonadal:Proyectos_Fonadin_2020_Paps_Aps_1.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 801985
+    }
+  ]
+}

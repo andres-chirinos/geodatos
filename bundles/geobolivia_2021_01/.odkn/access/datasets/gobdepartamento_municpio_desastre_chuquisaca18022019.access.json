@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/gobdepartamento_municpio_desastre_chuquisaca18022019",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_GobDepartamento.Municpio_Desastre_Chuquisaca18022019/GobDepartamento:Municpio_Desastre_Chuquisaca18022019.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 456077
+    }
+  ]
+}

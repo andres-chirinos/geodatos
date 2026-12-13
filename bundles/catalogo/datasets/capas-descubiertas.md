@@ -23,12 +23,12 @@ x-odkn:
   metadata:
     - standard: "datapackage/2.0"
       path: "/datasets/datapackage.json"
-      sha256: "723cf2c05cdb355ded42810e27372c9c61b87d2f940eb913d4f9fefe681aab7c"
+      sha256: "f3dfd88dc11b5a4114d30a8cebf3b9ce847f6a5fde42f5047eae7c447e7e0002"
       format: "application/json"
   contracts:
     - standard: "tableschema/datapackage"
       path: "/datasets/datapackage.json"
-      sha256: "723cf2c05cdb355ded42810e27372c9c61b87d2f940eb913d4f9fefe681aab7c"
+      sha256: "f3dfd88dc11b5a4114d30a8cebf3b9ce847f6a5fde42f5047eae7c447e7e0002"
       format: "application/json"
   distributions:
     - ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/descubrir/capas.csv"

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/geonode_mmaya_pe_inachaca_e9d251af",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_mmaya_pe_inachaca_e9d251af/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 2424,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_mmaya_pe_inachaca_e9d251af/datapackage.json"
+    }
+  ]
+}

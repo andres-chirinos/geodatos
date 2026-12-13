@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/infocapa_layer_mancha_urbana_cocha_mhm1d",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_minplanifica_infocapa_layer_mancha_urbana_cocha_mhm1d/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 36892,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/infocapa_layer_mancha_urbana_cocha_mhm1d/datapackage.json"
+    }
+  ]
+}

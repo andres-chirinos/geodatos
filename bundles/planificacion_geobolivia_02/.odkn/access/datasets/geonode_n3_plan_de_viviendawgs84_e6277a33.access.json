@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/geonode_n3_plan_de_viviendawgs84_e6277a33",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_n3_plan_de_viviendawgs84_e6277a33/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 2184,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_n3_plan_de_viviendawgs84_e6277a33/datapackage.json"
+    }
+  ]
+}

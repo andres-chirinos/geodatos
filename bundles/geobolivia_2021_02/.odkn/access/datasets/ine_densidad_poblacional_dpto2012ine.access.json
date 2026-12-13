@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/ine_densidad_poblacional_dpto2012ine",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/ine.Densidad_Poblacional_Dpto2012ine/ine:Densidad_Poblacional_Dpto2012ine.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 4567160
+    }
+  ]
+}

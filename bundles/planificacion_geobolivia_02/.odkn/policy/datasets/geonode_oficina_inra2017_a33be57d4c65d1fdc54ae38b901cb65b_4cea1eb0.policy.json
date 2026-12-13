@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/geonode_oficina_inra2017_a33be57d4c65d1fdc54ae38b901cb65b_4cea1eb0",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  }
+}

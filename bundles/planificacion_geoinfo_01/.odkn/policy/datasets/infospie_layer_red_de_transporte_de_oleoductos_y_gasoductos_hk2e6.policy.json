@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/infospie_layer_red_de_transporte_de_oleoductos_y_gasoductos_hk2e6",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  }
+}

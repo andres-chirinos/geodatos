@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/geonode_segundo_orden_2014_c9c4a468",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/layer_countries",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_raisg_ama_layer_countries/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 2603650,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/raisg_ama/layer_countries/datapackage.json"
+    },
+    {
+      "id": "ogc-wfs",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://ama.raisg.org:8443/geoserver/ows",
+      "conforms_to": "https://www.ogc.org/standards/wfs",
+      "resource_selector": "layer:countries",
+      "supported_formats": [
+        "application/json",
+        "application/gml+xml"
+      ],
+      "capabilities": [
+        "bbox-filter",
+        "pagination"
+      ],
+      "max_features_hint": 9,
+      "read_only": true,
+      "connector_id": "ogc-wfs"
+    }
+  ]
+}

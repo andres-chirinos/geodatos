@@ -1,0 +1,53 @@
+name: Validar ODKN
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'bundles/**'
+      - 'archivar/catalogo_odkn.py'
+      - 'archivar/test_odkn.py'
+      - '.github/workflows/validar_odkn.yml'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: validate ODKN bundles and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar dependencias de validación
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest "git+https://github.com/andres-chirinos/odkn.git#subdirectory=usecases/odkn/python"
+      - name: Ejecutar pruebas unitarias ODKN
+        run: |
+          pytest archivar/test_odkn.py
+      - name: Validar bundles ODKN
+        run: |
+          python -m archivar.catalogo_odkn validate
+          odkn schema-index bundles/catalogo --check --json
+      - name: Verificar empaquetado portátil (odkn pack)
+        run: |
+          set -euo pipefail
+          out_dir="$(mktemp -d)"
+          trap 'rm -rf "$out_dir"' EXIT
+          sample_shard="$(python -c 'import json; d=json.load(open("bundles/bundles.json", encoding="utf-8")); shards=[b["id"] for b in d["bundles"] if b.get("total_shards", 1) > 1]; print(shards[0] if shards else next(b["id"] for b in d["bundles"] if b["id"] != "catalogo"))')"
+          python -m archivar.catalogo_odkn pack --out "$out_dir" --bundle catalogo --bundle "$sample_shard"
+          for archive in "$out_dir"/*.tar.gz; do
+            echo "Validando archivo empaquetado: $archive"
+            odkn validate "$archive" --strict --json
+          done

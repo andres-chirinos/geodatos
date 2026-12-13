@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Mapa del número de eventos naturales por zonas en las ciudades de La Paz y El Alto_ 2011"
+description: "Este mapa representa la ocurrencia de eventos naturales por zonas en las ciudades de La Paz y El Alto, contienen información únicamante del número de eventos ocurridos desde el año 1970 hasta el 2007. Elaborado por el Programa Andino de Formación y de Investigación sobre la Vulnerabilidad y los Rie…"
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "presidencia_geobolivia"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_eventos_por_zonas/metadata.json"
+    title: "Metadatos de geonode:eventos_por_zonas en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_eventos_por_zonas/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-08-29T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Mapa del número de eventos naturales por zonas en las ciudades de La Paz y El Alto_ 2011"
+    alt_label:
+      - "geonode:eventos_por_zonas"
+      - "geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 84039
+      sha256: "770641e25c9da6b772a069cf0404ec3e0701bdfbbb6f43eb8b934b4edc5990b8"
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 271636
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 99187
+      sha256: "7473288e73952c363bd8ba4b1bf9f7afedb8831d4f95b743dbf60e887952c28d"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/presidencia_geobolivia.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_eventos_por_zonas/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_eventos_por_zonas/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_eventos_por_zonas/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-68.244746, -16.634489, -68.019378, -16.432346]
+---
+
+# Mapa del número de eventos naturales por zonas en las ciudades de La Paz y El Alto_ 2011
+
+Este mapa representa la ocurrencia de eventos naturales por zonas en las ciudades de La Paz y El Alto, contienen información únicamante del número de eventos ocurridos desde el año 1970 hasta el 2007. Elaborado por el Programa Andino de Formación y de Investigación sobre la Vulnerabilidad y los Riesgos Urbanos - Bolivia, Ecuador, Perú - PACIVUR del Instituto de Investigaciones para el Desarrollo (IRD), en el año 2011.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:eventos_por_zonas`[^metadata]
+- **Fuente:** [GeoBolivia en Presidencia](../services/presidencia_geobolivia.md)
+- **Ítem Archive.org:** [`geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas`](https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas)[^archive]
+- **Fecha de archivado:** `2026-08-29`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 171
+- **Extensión WGS84:** `[-68.244746, -16.634489, -68.019378, -16.432346]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_eventos_por_zonas/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas) (`https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_eventos_por_zonas`).
+[^metadata]: Metadatos de geonode:eventos_por_zonas en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_eventos_por_zonas/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_eventos_por_zonas/datapackage.json`).

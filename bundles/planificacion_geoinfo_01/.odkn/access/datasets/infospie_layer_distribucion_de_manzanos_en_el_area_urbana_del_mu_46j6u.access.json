@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/infospie_layer_distribucion_de_manzanos_en_el_area_urbana_del_mu_46j6u",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_planificacion_geoinfo_infospie_layer_distribucion_de_manzanos_en_el_are_f8e0093dde90/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 321808,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geoinfo/infospie_layer_distribucion_de_manzanos_en_el_area_urbana_del_mu_46j6u/datapackage.json"
+    }
+  ]
+}

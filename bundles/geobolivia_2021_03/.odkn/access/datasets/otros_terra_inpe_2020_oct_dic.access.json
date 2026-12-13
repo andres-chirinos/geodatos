@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/otros_terra_inpe_2020_oct_dic",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_otros.TERRA_INPE_2020_OCT_DIC/otros:TERRA_INPE_2020_OCT_DIC.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 6662711
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/mdmaya_ckylmt_aptitud_forraje",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/mdmaya.CKyLMT_aptitud_forraje/mdmaya:CKyLMT_aptitud_forraje.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 8866511
+    }
+  ]
+}

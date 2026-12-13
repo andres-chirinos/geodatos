@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/bo_satd_katari_well",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_mmaya_oieau_bo_satd_katari_well/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 35383,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_oieau/bo_satd_katari_well/datapackage.json"
+    },
+    {
+      "id": "ogc-wfs",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://www.oieau-wiss.org/geoserver/ows",
+      "conforms_to": "https://www.ogc.org/standards/wfs",
+      "resource_selector": "bo_satd_katari:well",
+      "supported_formats": [
+        "application/json",
+        "application/gml+xml"
+      ],
+      "capabilities": [
+        "bbox-filter",
+        "pagination"
+      ],
+      "max_features_hint": 444,
+      "read_only": true,
+      "connector_id": "ogc-wfs"
+    }
+  ]
+}

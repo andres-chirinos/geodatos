@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/prrd_vuln_disponibilidadagua_corocoro",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_prrd.vuln_disponibilidadagua_corocoro/prrd:vuln_disponibilidadagua_corocoro.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 525194
+    }
+  ]
+}

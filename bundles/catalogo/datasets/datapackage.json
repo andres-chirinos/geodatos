@@ -1,0 +1,345 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "geodatos_bolivia_indices",
+  "title": "Índices tabulares del repositorio geodatos de Bolivia",
+  "resources": [
+    {
+      "name": "capas_descubiertas",
+      "type": "table",
+      "path": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/descubrir/capas.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 4480403,
+      "schema": {
+        "fields": [
+          {
+            "name": "geoserver",
+            "type": "string",
+            "description": "Clave del geoservidor en directorio.json."
+          },
+          {
+            "name": "nombre",
+            "type": "string",
+            "description": "Nombre técnico de la capa OGC (workspace:capa)."
+          },
+          {
+            "name": "titulo",
+            "type": "string",
+            "description": "Título declarado por el servicio."
+          },
+          {
+            "name": "descripcion",
+            "type": "string",
+            "description": "Resumen o abstract de la capa."
+          },
+          {
+            "name": "epsg",
+            "type": "string",
+            "description": "Código EPSG declarado en GetCapabilities."
+          },
+          {
+            "name": "min_x",
+            "type": "number",
+            "description": "Coordenada mínima X del bounding box."
+          },
+          {
+            "name": "max_x",
+            "type": "number",
+            "description": "Coordenada máxima X del bounding box."
+          },
+          {
+            "name": "min_y",
+            "type": "number",
+            "description": "Coordenada mínima Y del bounding box."
+          },
+          {
+            "name": "max_y",
+            "type": "number",
+            "description": "Coordenada máxima Y del bounding box."
+          },
+          {
+            "name": "wms",
+            "type": "boolean",
+            "description": "Disponibilidad en WMS."
+          },
+          {
+            "name": "wfs",
+            "type": "boolean",
+            "description": "Disponibilidad en WFS."
+          },
+          {
+            "name": "fecha_encontrado",
+            "type": "date",
+            "description": "Fecha de primer descubrimiento."
+          },
+          {
+            "name": "fecha_removido",
+            "type": "date",
+            "description": "Fecha en que dejó de aparecer en el servicio."
+          }
+        ]
+      }
+    },
+    {
+      "name": "datasets_evaluados",
+      "type": "table",
+      "path": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/evaluar/datasets.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 2911649,
+      "schema": {
+        "fields": [
+          {
+            "name": "geoserver",
+            "type": "string",
+            "description": "Clave del geoservidor."
+          },
+          {
+            "name": "nombre",
+            "type": "string",
+            "description": "Nombre técnico de la capa OGC."
+          },
+          {
+            "name": "descripcion",
+            "type": "string",
+            "description": "Descripción de la capa."
+          },
+          {
+            "name": "wfs_activo",
+            "type": "boolean",
+            "description": "Si la capa respondió por WFS."
+          },
+          {
+            "name": "fallas_wfs_90d",
+            "type": "integer",
+            "description": "Fallas WFS acumuladas en los últimos 90 días."
+          },
+          {
+            "name": "bbox_area",
+            "type": "number",
+            "description": "Área aproximada del bounding box."
+          },
+          {
+            "name": "n_features",
+            "type": "integer",
+            "description": "Número estimado de entidades vectoriales."
+          },
+          {
+            "name": "bytes_estimados",
+            "type": "integer",
+            "description": "Tamaño estimado en bytes."
+          },
+          {
+            "name": "geometria_valida",
+            "type": "boolean",
+            "description": "Indicador de validez geométrica."
+          },
+          {
+            "name": "errores_evaluar",
+            "type": "integer",
+            "description": "Intentos fallidos de evaluación."
+          },
+          {
+            "name": "errores_archivar",
+            "type": "integer",
+            "description": "Intentos fallidos de archivado."
+          },
+          {
+            "name": "archivado",
+            "type": "boolean",
+            "description": "Indica si ya existe un paquete archivado."
+          },
+          {
+            "name": "fecha_ultima_evaluacion",
+            "type": "date",
+            "description": "Fecha de la última evaluación."
+          },
+          {
+            "name": "fecha_ultimo_archivo_intento",
+            "type": "date",
+            "description": "Fecha del último intento de archivado."
+          },
+          {
+            "name": "fecha_archivado",
+            "type": "date",
+            "description": "Fecha efectiva de archivado."
+          }
+        ]
+      }
+    },
+    {
+      "name": "paquetes_archivados",
+      "type": "table",
+      "path": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/paquetes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 3643660,
+      "schema": {
+        "fields": [
+          {
+            "name": "geoserver",
+            "type": "string",
+            "description": "Clave del geoservidor proveedor."
+          },
+          {
+            "name": "nombre",
+            "type": "string",
+            "description": "Nombre técnico de la capa OGC."
+          },
+          {
+            "name": "titulo",
+            "type": "string",
+            "description": "Título del dataset."
+          },
+          {
+            "name": "descripcion",
+            "type": "string",
+            "description": "Descripción del dataset."
+          },
+          {
+            "name": "fecha_archivado",
+            "type": "date",
+            "description": "Fecha en que se archivó la capa."
+          },
+          {
+            "name": "archive_item",
+            "type": "string",
+            "description": "Identificador del ítem en Archive.org."
+          },
+          {
+            "name": "epsg",
+            "type": "integer",
+            "description": "Código EPSG de la capa."
+          },
+          {
+            "name": "bbox_area",
+            "type": "number",
+            "description": "Área aproximada del bounding box."
+          },
+          {
+            "name": "n_features",
+            "type": "integer",
+            "description": "Cantidad de entidades vectoriales."
+          },
+          {
+            "name": "bytes_geojson",
+            "type": "integer",
+            "description": "Tamaño en bytes del archivo GeoJSON."
+          },
+          {
+            "name": "bytes_geoparquet",
+            "type": "integer",
+            "description": "Tamaño en bytes del archivo GeoParquet."
+          },
+          {
+            "name": "tiene_legend_png",
+            "type": "boolean",
+            "description": "Indica si posee leyenda PNG."
+          },
+          {
+            "name": "tiene_map_png",
+            "type": "boolean",
+            "description": "Indica si posee vista previa de mapa PNG."
+          },
+          {
+            "name": "tiene_sample_json",
+            "type": "boolean",
+            "description": "Indica si posee muestra JSON."
+          },
+          {
+            "name": "normalizado",
+            "type": "boolean",
+            "description": "Indica si fue normalizado a GeoParquet en EPSG:4326."
+          },
+          {
+            "name": "hash",
+            "type": "string",
+            "description": "Hash de contenido de la capa."
+          },
+          {
+            "name": "bytes_pmtiles",
+            "type": "integer",
+            "description": "Tamaño en bytes del archivo PMTiles."
+          }
+        ]
+      }
+    },
+    {
+      "name": "catalogo_geobolivia_2021",
+      "type": "table",
+      "path": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/geobolivia_2021/catalogo.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 629501,
+      "schema": {
+        "fields": [
+          {
+            "name": "coleccion",
+            "type": "string",
+            "description": "Identificador de colección histórica."
+          },
+          {
+            "name": "geoserver",
+            "type": "string",
+            "description": "Identificador lógico del servidor origen."
+          },
+          {
+            "name": "fuente",
+            "type": "string",
+            "description": "Nombre de la fuente histórica."
+          },
+          {
+            "name": "nombre",
+            "type": "string",
+            "description": "Nombre original de la capa."
+          },
+          {
+            "name": "titulo",
+            "type": "string",
+            "description": "Título de la capa histórica."
+          },
+          {
+            "name": "descripcion",
+            "type": "string",
+            "description": "Descripción original de la capa."
+          },
+          {
+            "name": "fecha_archivado",
+            "type": "date",
+            "description": "Fecha de archivado histórico."
+          },
+          {
+            "name": "archive_item",
+            "type": "string",
+            "description": "Identificador del ítem en Archive.org."
+          },
+          {
+            "name": "size_bytes",
+            "type": "integer",
+            "description": "Tamaño del archivo GeoJSON en bytes."
+          },
+          {
+            "name": "geojson_url",
+            "type": "string",
+            "description": "URL directa de descarga GeoJSON en Archive.org."
+          },
+          {
+            "name": "geoparquet_url",
+            "type": "string",
+            "description": "URL directa de descarga GeoParquet si existe."
+          },
+          {
+            "name": "tiene_map_png",
+            "type": "boolean",
+            "description": "Indica si dispone de mapa PNG."
+          },
+          {
+            "name": "tiene_sample_json",
+            "type": "boolean",
+            "description": "Indica si dispone de muestra JSON."
+          }
+        ]
+      }
+    }
+  ]
+}

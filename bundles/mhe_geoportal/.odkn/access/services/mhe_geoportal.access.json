@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "services/mhe_geoportal",
+  "resources": [
+    {
+      "id": "ogc-wfs",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://geoportal.mhe.gob.bo/geoserver/ows",
+      "conforms_to": "https://www.ogc.org/standards/wfs",
+      "resource_selector": "GetCapabilities",
+      "supported_formats": [
+        "application/json",
+        "application/gml+xml"
+      ],
+      "capabilities": [
+        "bbox-filter",
+        "pagination"
+      ],
+      "contract_ref": "https://geoportal.mhe.gob.bo/geoserver/ows?service=WFS&request=GetCapabilities",
+      "max_features_hint": 10000,
+      "read_only": true,
+      "connector_id": "ogc-wfs"
+    },
+    {
+      "id": "ogc-wms",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://geoportal.mhe.gob.bo/geoserver/ows",
+      "conforms_to": "https://www.ogc.org/standards/wms",
+      "resource_selector": "GetCapabilities",
+      "supported_formats": [
+        "image/png",
+        "application/xml"
+      ],
+      "capabilities": [
+        "bbox-filter"
+      ],
+      "contract_ref": "https://geoportal.mhe.gob.bo/geoserver/ows?service=WMS&request=GetCapabilities",
+      "max_bytes_hint": 10485760,
+      "read_only": true,
+      "connector_id": "ogc-wms"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/geonode_elalto_uso_actual_2357d6fa_f83e5958b835b44cd17bf7225c5ccebf",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_elalto_uso_actual_2357d6fa_f83e5958b83_e36063374b49/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 53136,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_elalto_uso_actual_2357d6fa_f83e5958b835b44cd17bf7225c5ccebf/datapackage.json"
+    }
+  ]
+}

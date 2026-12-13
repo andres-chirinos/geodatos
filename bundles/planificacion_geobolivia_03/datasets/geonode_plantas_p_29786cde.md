@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Plantas de tratamiento de agua en las ciudades de La Paz y El Alto (2011)"
+description: "Información geoespacial de la distribución geográfica de las plantas de tratamiento de agua naturales que tiene como proposito eliminar los microorganismos, sustancias químicas, caracteres físicos que sean nocivos para la salud humana de la empresa EPSAS (Empresa Pública Social de Agua y Saneamient…"
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "planificacion_geobolivia"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_plantas_p_29786cde/metadata.json"
+    title: "Metadatos de geonode:plantas_p_29786cde en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_plantas_p_29786cde/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-08-04T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Plantas de tratamiento de agua en las ciudades de La Paz y El Alto (2011)"
+    alt_label:
+      - "geonode:plantas_p_29786cde"
+      - "geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 2965
+      sha256: "3a48b1069ae719962de456b7298dac0d976454755bfa0b78ad308e75326f2e23"
+    - ref: "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 1991
+    - ref: "https://archive.org/download/geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 18336
+      sha256: "dd63e8215ab463cc8d7cd931a1c4b5ca2e6836d1caeed6a9e2f36e7f865073e0"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/planificacion_geobolivia.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_plantas_p_29786cde/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Planificación"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_plantas_p_29786cde/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Planificación"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_plantas_p_29786cde/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-68.26436, -16.569356, -68.103041, -16.455486]
+---
+
+# Plantas de tratamiento de agua en las ciudades de La Paz y El Alto (2011)
+
+Información geoespacial de la distribución geográfica de las plantas de tratamiento de agua naturales que tiene como proposito eliminar los microorganismos, sustancias químicas, caracteres físicos que sean nocivos para la salud humana de la empresa EPSAS (Empresa Pública Social de Agua y Saneamiento) en las ciudades de La Paz y El Alto. Elaborado por el Programa Andino de Formación y de Investigación sobre la Vulnerabilidad y los Riesgos Urbanos - Bolivia, Ecuador, Perú - PACIVUR del Instituto de Investigaciones para el Desarrollo (IRD), en el año 2011.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:plantas_p_29786cde`[^metadata]
+- **Fuente:** [GeoBolivia en Planificación](../services/planificacion_geobolivia.md)
+- **Ítem Archive.org:** [`geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde`](https://archive.org/details/geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde)[^archive]
+- **Fecha de archivado:** `2026-08-04`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 5
+- **Extensión WGS84:** `[-68.26436, -16.569356, -68.103041, -16.455486]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_plantas_p_29786cde/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde) (`https://archive.org/details/geodatosbolivia_planificacion_geobolivia_geonode_plantas_p_29786cde`).
+[^metadata]: Metadatos de geonode:plantas_p_29786cde en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_plantas_p_29786cde/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/planificacion_geobolivia/geonode_plantas_p_29786cde/datapackage.json`).

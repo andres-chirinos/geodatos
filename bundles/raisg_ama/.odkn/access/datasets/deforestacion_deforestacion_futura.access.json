@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/deforestacion_deforestacion_futura",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_raisg_ama_deforestacion_deforestacion_futura/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 594600,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/raisg_ama/deforestacion_deforestacion_futura/datapackage.json"
+    },
+    {
+      "id": "ogc-wfs",
+      "access_kind": "data-service",
+      "endpoint_uri": "https://ama.raisg.org:8443/geoserver/ows",
+      "conforms_to": "https://www.ogc.org/standards/wfs",
+      "resource_selector": "deforestacion:deforestacion_futura",
+      "supported_formats": [
+        "application/json",
+        "application/gml+xml"
+      ],
+      "capabilities": [
+        "bbox-filter",
+        "pagination"
+      ],
+      "max_features_hint": 17762,
+      "read_only": true,
+      "connector_id": "ogc-wfs"
+    }
+  ]
+}

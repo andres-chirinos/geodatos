@@ -1,0 +1,20 @@
+# Datasets — Sistema de Monitoreo de La Madre Tierra y Cambio Climático del Ministerio de Medio Ambiente y Agua (MMAyA)
+
+Total en este bundle: 16 datasets.
+
+- [climate_change](smtcc_climate_change.md) (`smtcc:climate_change`)
+- [raster_amenaza_de_granizo_lj109i](smtcc_raster_amenaza_de_granizo_lj109i.md) (`smtcc:raster_amenaza_de_granizo_lj109i`)
+- [raster_amenaza_de_helada_9zo45](smtcc_raster_amenaza_de_helada_9zo45.md) (`smtcc:raster_amenaza_de_helada_9zo45`)
+- [raster_amenaza_de_helada_con_temperatura_minima_zdkq2](smtcc_raster_amenaza_de_helada_con_temperatura_minima_zdkq2.md) (`smtcc:raster_amenaza_de_helada_con_temperatura_minima_zdkq2`)
+- [raster_amenaza_de_incendios_hqy3w](smtcc_raster_amenaza_de_incendios_hqy3w.md) (`smtcc:raster_amenaza_de_incendios_hqy3w`)
+- [raster_amenaza_de_inundacione_v06fp](smtcc_raster_amenaza_de_inundacione_v06fp.md) (`smtcc:raster_amenaza_de_inundacione_v06fp`)
+- [raster_amenaza_de_presencia_de_helada_por_dias_lgx8c](smtcc_raster_amenaza_de_presencia_de_helada_por_dias_lgx8c.md) (`smtcc:raster_amenaza_de_presencia_de_helada_por_dias_lgx8c`)
+- [raster_biomasa_aerea_nwyqw](smtcc_raster_biomasa_aerea_nwyqw.md) (`smtcc:raster_biomasa_aerea_nwyqw`)
+- [raster_carbono_del_suelo_organico_sddl7](smtcc_raster_carbono_del_suelo_organico_sddl7.md) (`smtcc:raster_carbono_del_suelo_organico_sddl7`)
+- [raster_estaciones_hidrologicas_ga3s5g](smtcc_raster_estaciones_hidrologicas_ga3s5g.md) (`smtcc:raster_estaciones_hidrologicas_ga3s5g`)
+- [raster_isoyetas_rbbsof](smtcc_raster_isoyetas_rbbsof.md) (`smtcc:raster_isoyetas_rbbsof`)
+- [raster_staciones_meteorologicas_nhez2g](smtcc_raster_staciones_meteorologicas_nhez2g.md) (`smtcc:raster_staciones_meteorologicas_nhez2g`)
+- [raster__unidades_hidricas_balance_hidrico__9mz86](smtcc_raster_unidades_hidricas_balance_hidrico_9mz86.md) (`smtcc:raster__unidades_hidricas_balance_hidrico__9mz86`)
+- [sdv_layer_45e97108_00ea_481f_b0e0_4c37a7c1da7f](smtcc_sdv_layer_45e97108_00ea_481f_b0e0_4c37a7c1da7f.md) (`smtcc:sdv_layer_45e97108_00ea_481f_b0e0_4c37a7c1da7f`)
+- [sdv_layer_8a1ef1a1_29f6_4930_8ea7_f5651dc62339](smtcc_sdv_layer_8a1ef1a1_29f6_4930_8ea7_f5651dc62339.md) (`smtcc:sdv_layer_8a1ef1a1_29f6_4930_8ea7_f5651dc62339`)
+- [sdv_layer_b26d0238_ed98_43ab_b739_a9eb6011570a](smtcc_sdv_layer_b26d0238_ed98_43ab_b739_a9eb6011570a.md) (`smtcc:sdv_layer_b26d0238_ed98_43ab_b739_a9eb6011570a`)

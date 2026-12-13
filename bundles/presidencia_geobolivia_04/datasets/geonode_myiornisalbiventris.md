@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "myiornisalbiventris"
+description: "Capa vectorial geonode:myiornisalbiventris de GeoBolivia en Presidencia archivada en Archive.org."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "presidencia_geobolivia"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_myiornisalbiventris/metadata.json"
+    title: "Metadatos de geonode:myiornisalbiventris en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_myiornisalbiventris/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-08-30T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "myiornisalbiventris"
+    alt_label:
+      - "geonode:myiornisalbiventris"
+      - "geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 192998
+      sha256: "aa60adf0d7827f21321ecf7b4b5b12aabccdafcb8877328f8bf333d3c7a30f07"
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 5527958
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 231823
+      sha256: "8e279c3947f8e87855e56870d32214ee012318d4add805e3f686fd5c7de96b8a"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/presidencia_geobolivia.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_myiornisalbiventris/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_myiornisalbiventris/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_myiornisalbiventris/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-76.608328, -18.291664, -63.183327, -6.399997]
+---
+
+# myiornisalbiventris
+
+Capa vectorial geonode:myiornisalbiventris de GeoBolivia en Presidencia archivada en Archive.org.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:myiornisalbiventris`[^metadata]
+- **Fuente:** [GeoBolivia en Presidencia](../services/presidencia_geobolivia.md)
+- **Ítem Archive.org:** [`geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris`](https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris)[^archive]
+- **Fecha de archivado:** `2026-08-30`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 6304
+- **Extensión WGS84:** `[-76.608328, -18.291664, -63.183327, -6.399997]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_myiornisalbiventris/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris) (`https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_myiornisalbiventris`).
+[^metadata]: Metadatos de geonode:myiornisalbiventris en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_myiornisalbiventris/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_myiornisalbiventris/datapackage.json`).

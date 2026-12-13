@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/grilla_geoestad_stica_censo_agropecuario_2013_cultivo_de_tomate_campa_a_de_invierno_ca_2013_nivel_5",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_ine_idg_grilla_geoestad_stica_censo_agropecuario_2013_cultivo_de_tomate_dad692cf3769/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 3252319,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/ine_idg/grilla_geoestad_stica_censo_agropecuario_2013_cultivo_de_tomate_campa_a_de_invierno_ca_2013_nivel_5/datapackage.json"
+    }
+  ]
+}

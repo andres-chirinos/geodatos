@@ -1,0 +1,4 @@
+code,label,stage,description
+crs,CRS no inferible o fuera de Bolivia,normalizacion-geoparquet,La capa no pudo reproyectarse de forma confiable a EPSG:4326 dentro de los límites de Bolivia.
+geometria,Geometría vacía o inválida,normalizacion-geoparquet,"El archivo contiene geometrías vacías, corruptas o incompatibles con la escritura GeoParquet."
+pmtiles,Fallo en generación de teselas PMTiles,generacion-pmtiles,La generación de dataset.pmtiles fue omitida por límites técnicos o error de teselado.

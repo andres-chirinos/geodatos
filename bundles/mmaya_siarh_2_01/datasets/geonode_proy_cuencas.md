@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "Plan Director Cuenca Río Mizque - MIC"
+description: "PDCRM (Plan Director de la Cuenca Río Mizque). Muestra la ubicacion y la información relevante de los proyectos en gestion cuencas, en el marco del Plan Director de la Cuenca Río Mizque."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "mmaya_siarh_2"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_siarh_2/geonode_proy_cuencas/metadata.json"
+    title: "Metadatos de geonode:proy_cuencas en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_siarh_2/geonode_proy_cuencas/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-04-13T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "Plan Director Cuenca Río Mizque - MIC"
+    alt_label:
+      - "geonode:proy_cuencas"
+      - "geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 426193
+      sha256: "5bb35291b06b23d29076c7c82d6ce86e0a764b7172a5bd02a06c9f2083082802"
+    - ref: "https://archive.org/download/geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 1009420
+    - ref: "https://archive.org/download/geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 89892
+      sha256: "89d07d1c8ff46d16e095bfb23eadc0d36c28039c3b9d0b25890f9e7b1f004eaa"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/mmaya_siarh_2.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_siarh_2/geonode_proy_cuencas/collection.json"
+      format: "application/json"
+      publisher:
+        name: "Infraestructura de Datos Espaciales del Sistema de Información Ambiental y de Recursos Hídricos (SIARH) (2)"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_siarh_2/geonode_proy_cuencas/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "Infraestructura de Datos Espaciales del Sistema de Información Ambiental y de Recursos Hídricos (SIARH) (2)"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_siarh_2/geonode_proy_cuencas/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-65.791863, -18.734165, -64.111134, -17.490287]
+---
+
+# Plan Director Cuenca Río Mizque - MIC
+
+PDCRM (Plan Director de la Cuenca Río Mizque). Muestra la ubicacion y la información relevante de los proyectos en gestion cuencas, en el marco del Plan Director de la Cuenca Río Mizque.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:proy_cuencas`[^metadata]
+- **Fuente:** [Infraestructura de Datos Espaciales del Sistema de Información Ambiental y de Recursos Hídricos (SIARH) (2)](../services/mmaya_siarh_2.md)
+- **Ítem Archive.org:** [`geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas`](https://archive.org/details/geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas)[^archive]
+- **Fecha de archivado:** `2026-04-13`
+- **EPSG declarado:** `EPSG:32720`
+- **Número de entidades:** 11
+- **Extensión WGS84:** `[-65.791863, -18.734165, -64.111134, -17.490287]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_siarh_2/geonode_proy_cuencas/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas) (`https://archive.org/details/geodatosbolivia_mmaya_siarh_2_geonode_proy_cuencas`).
+[^metadata]: Metadatos de geonode:proy_cuencas en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_siarh_2/geonode_proy_cuencas/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/mmaya_siarh_2/geonode_proy_cuencas/datapackage.json`).

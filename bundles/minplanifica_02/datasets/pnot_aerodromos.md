@@ -1,0 +1,93 @@
+---
+type: "Dataset"
+title: "aerodromos"
+description: "Capa vectorial pnot:aerodromos de Geoserver del Ministerio de Planificación del Desarollo archivada en Archive.org."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "minplanifica"
+  - "geoparquet"
+  - "pmtiles"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_minplanifica_pnot_aerodromos"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_minplanifica_pnot_aerodromos)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/pnot_aerodromos/metadata.json"
+    title: "Metadatos de pnot:aerodromos en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/pnot_aerodromos/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-04-14T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "aerodromos"
+    alt_label:
+      - "pnot:aerodromos"
+      - "geodatosbolivia_minplanifica_pnot_aerodromos"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_minplanifica_pnot_aerodromos/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 6568
+      sha256: "6b13923e83e19978fb926ff60f0e819b46222b158956e6f905516c31a76df15e"
+    - ref: "https://archive.org/download/geodatosbolivia_minplanifica_pnot_aerodromos/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 14241
+    - ref: "https://archive.org/download/geodatosbolivia_minplanifica_pnot_aerodromos/dataset.pmtiles"
+      media_type: "application/vnd.pmtiles"
+      format: "pmtiles"
+      byte_size: 21315
+      sha256: "ed545f7800654edf913e07a570bb4fb2b1eb72e9efb1048977610695af204985"
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/minplanifica.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/pnot_aerodromos/collection.json"
+      format: "application/json"
+      publisher:
+        name: "Geoserver del Ministerio de Planificación del Desarollo"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/pnot_aerodromos/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "Geoserver del Ministerio de Planificación del Desarollo"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/pnot_aerodromos/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-69.096483, -22.771816, -57.820119, -10.889017]
+---
+
+# aerodromos
+
+Capa vectorial pnot:aerodromos de Geoserver del Ministerio de Planificación del Desarollo archivada en Archive.org.
+
+## Ficha técnica
+
+- **Capa original:** `pnot:aerodromos`[^metadata]
+- **Fuente:** [Geoserver del Ministerio de Planificación del Desarollo](../services/minplanifica.md)
+- **Ítem Archive.org:** [`geodatosbolivia_minplanifica_pnot_aerodromos`](https://archive.org/details/geodatosbolivia_minplanifica_pnot_aerodromos)[^archive]
+- **Fecha de archivado:** `2026-04-14`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 39
+- **Extensión WGS84:** `[-69.096483, -22.771816, -57.820119, -10.889017]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/pnot_aerodromos/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_minplanifica_pnot_aerodromos) (`https://archive.org/details/geodatosbolivia_minplanifica_pnot_aerodromos`).
+[^metadata]: Metadatos de pnot:aerodromos en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/pnot_aerodromos/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/minplanifica/pnot_aerodromos/datapackage.json`).

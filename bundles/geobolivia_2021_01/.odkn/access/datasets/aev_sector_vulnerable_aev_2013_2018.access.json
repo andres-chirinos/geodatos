@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/aev_sector_vulnerable_aev_2013_2018",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_aev.Sector_Vulnerable_AEV_2013_2018/aev:Sector_Vulnerable_AEV_2013_2018.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 7776153
+    }
+  ]
+}

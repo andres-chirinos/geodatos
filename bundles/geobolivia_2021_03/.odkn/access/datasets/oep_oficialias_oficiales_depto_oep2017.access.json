@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/oep_oficialias_oficiales_depto_oep2017",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/oep.Oficialias_Oficiales_Depto_Oep2017/oep:Oficialias_Oficiales_Depto_Oep2017.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 4566755
+    }
+  ]
+}

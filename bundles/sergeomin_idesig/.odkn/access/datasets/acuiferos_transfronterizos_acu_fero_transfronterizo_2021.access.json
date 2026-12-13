@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/acuiferos_transfronterizos_acu_fero_transfronterizo_2021",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_sergeomin_idesig_acuiferos_transfronterizos_acu_fero_transfronterizo_2021/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 5725230,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/sergeomin_idesig/acuiferos_transfronterizos_acu_fero_transfronterizo_2021/datapackage.json"
+    }
+  ]
+}

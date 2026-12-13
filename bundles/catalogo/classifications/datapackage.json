@@ -1,0 +1,141 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "geodatos_bolivia_clasificaciones",
+  "title": "Clasificaciones controladas del catálogo geodatos de Bolivia",
+  "resources": [
+    {
+      "name": "geoservidores_bolivia",
+      "type": "table",
+      "path": "geoservidores_bolivia.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 9720,
+      "hash": "sha256:348f238b28d13e927ea9ee3242e35bfed481b4144a1aba2170f6ca08c66fd039",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Identificador slug normalizado del geoservidor."
+          },
+          {
+            "name": "geoserver",
+            "type": "string",
+            "description": "Nombre clave del geoservidor en descubrir/directorio.json."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Descripción institucional del geoservidor."
+          },
+          {
+            "name": "ows",
+            "type": "string",
+            "description": "URL base del endpoint OGC OWS."
+          },
+          {
+            "name": "wms",
+            "type": "boolean",
+            "description": "Indica si el servicio WMS está activo."
+          },
+          {
+            "name": "wfs",
+            "type": "boolean",
+            "description": "Indica si el servicio WFS está activo."
+          },
+          {
+            "name": "publicado",
+            "type": "boolean",
+            "description": "Indica si posee datasets en archivar/publicados/."
+          },
+          {
+            "name": "datasets_archivados",
+            "type": "integer",
+            "description": "Cantidad de datasets archivados en bundles hermanos."
+          },
+          {
+            "name": "bundles",
+            "type": "string",
+            "description": "Lista de IDs de bundles hermanos separados por punto y coma."
+          }
+        ]
+      }
+    },
+    {
+      "name": "sistemas_referencia_bolivia",
+      "type": "table",
+      "path": "sistemas_referencia_bolivia.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 869,
+      "hash": "sha256:1269b20e4ed0a6621e9070526a5ecdfe062f98e6dfd620bd0b34344e96219462",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Código numérico EPSG."
+          },
+          {
+            "name": "epsg_code",
+            "type": "string",
+            "description": "Identificador estándar EPSG:<código>."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Nombre oficial del sistema de referencia espacial."
+          },
+          {
+            "name": "zone",
+            "type": "string",
+            "description": "Ámbito geográfico en Bolivia."
+          },
+          {
+            "name": "units",
+            "type": "string",
+            "description": "Unidad de coordenadas."
+          },
+          {
+            "name": "usage_in_geodatos",
+            "type": "string",
+            "description": "Rol del CRS dentro de los pipelines de geodatos."
+          }
+        ]
+      }
+    },
+    {
+      "name": "motivos_omision_normalizacion",
+      "type": "table",
+      "path": "motivos_omision_normalizacion.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 510,
+      "hash": "sha256:b8d6d83ee14da0150a002e935087a2724e192ac0c48234a5c48ae9b5f7486bca",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Código de motivo registrado en normalizar_omitidos.csv."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Etiqueta corta del motivo."
+          },
+          {
+            "name": "stage",
+            "type": "string",
+            "description": "Etapa del pipeline donde ocurre la omisión."
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Descripción técnica del criterio de omisión."
+          }
+        ]
+      }
+    }
+  ]
+}

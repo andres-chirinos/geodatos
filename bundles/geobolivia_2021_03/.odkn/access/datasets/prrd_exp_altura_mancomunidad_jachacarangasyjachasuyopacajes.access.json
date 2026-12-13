@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/prrd_exp_altura_mancomunidad_jachacarangasyjachasuyopacajes",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geobolivia_prrd.Exp_altura_Mancomunidad_JachaCarangasyJachaSuyoPacajes/prrd:Exp_altura_Mancomunidad_JachaCarangasyJachaSuyoPacajes.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 1397444
+    }
+  ]
+}

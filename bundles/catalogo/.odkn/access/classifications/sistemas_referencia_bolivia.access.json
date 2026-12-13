@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/sistemas_referencia_bolivia",
+  "resources": [
+    {
+      "id": "csv-local",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/sistemas_referencia_bolivia.csv",
+      "contract_ref": "classifications/datapackage.json",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "column-projection"
+      ],
+      "max_bytes_hint": 869
+    }
+  ]
+}

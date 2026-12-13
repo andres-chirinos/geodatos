@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/onu_flood_water_tsx_20140214_riberalta",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/onu.Flood_Water_TSX_20140214_Riberalta/onu:Flood_Water_TSX_20140214_Riberalta.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 14385944
+    }
+  ]
+}

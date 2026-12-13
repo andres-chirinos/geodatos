@@ -78,3 +78,22 @@ Cada colección contiene:
 - licencia `other` e intervalo temporal abierto, porque las fuentes no informan ninguno de los dos
 
 Las capas de GeoBolivia 2021 quedan fuera hasta tener geoparquet y PMTiles.
+
+## Catálogo ODKN
+
+`bundles/` publica el catálogo federado en formato [ODKN v0.4 / OKF v0.3](https://github.com/andres-chirinos/odkn), indexado en `bundles/bundles.json`.
+
+- `bundles/catalogo/` es el bundle central (hub de federación): reúne los servicios GeoServer (`services/`), conceptos y reglas del repositorio (`concepts/`, `rules/`), clasificaciones de referencia (`classifications/`), los índices tabulares del repositorio (`datasets/`), definiciones de variables (`variables/`) y consultas declarativas en DuckDB (`computations/`).
+- Cada fuente publicada (`archivar/publicados/<slug_geoserver>/` y `archivar/geobolivia_2021/`) tiene su propio bundle hermano en `bundles/<slug_geoserver>/`. Cuando una fuente supera los 450 datasets, se particiona en bundles hermanos (`<slug>_01/`, `<slug>_02/`, ...) para mantenerse por debajo del límite de empaquetado portátil de `odkn` (2.000 archivos y 50 MiB por archivo `.tar.gz`).
+
+Cada bundle separa las tres capas de ODKN:
+
+- **Capa 1 (conocimiento normativo)**: `index.md`, `log.md` y documentos Markdown con frontmatter YAML (`x-odkn`) para servicios y datasets, enlazando distribuciones en Archive.org, descriptores Data Package v2 / STAC, cobertura espacial WGS84 (`coverage.spatial_bbox`), linaje y relaciones semánticas sin duplicar esquemas físicos.
+- **Capa 2 (descriptores de acceso)**: `.odkn/access/<concept_id>.access.json` (`schema_version: "0.4"`), con descriptores `tabular-descriptor` para los GeoParquet/CSV y `data-service` para endpoints OGC WFS/WMS HTTPS activos.
+- **Capa 3 (gobernanza no autoritativa)**: `.odkn/policy/<concept_id>.policy.json` (`schema_version: "0.3"`, `authoritative: false`, nivel `L0` y etiquetas `TLP:CLEAR`).
+
+`actualizar.py`, `normalizar.py` y `enriquecer_metadatos.py` actualizan automáticamente los bundles de las fuentes modificadas y el hub `bundles/catalogo/`. También puede ejecutarse manualmente con `python -m archivar.catalogo_odkn`:
+
+- `python -m archivar.catalogo_odkn build`: reconstruye los bundles y `bundles/bundles.json`
+- `python -m archivar.catalogo_odkn validate`: ejecuta `odkn validate --strict --json` sobre todos los bundles
+- `python -m archivar.catalogo_odkn pack --out <dir>`: empaqueta los bundles con `odkn pack` y genera `SHA256SUMS`

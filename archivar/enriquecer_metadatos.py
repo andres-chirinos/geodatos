@@ -14,6 +14,7 @@ from archivar.actualizar import (
     parse_bool,
     rutas_publicacion,
 )
+from archivar.catalogo_odkn import actualizar_fuentes_odkn
 from descubrir.metadatos import leer_metadatos
 
 
@@ -259,6 +260,8 @@ def main() -> int:
         errores = actualizar_archive_org(
             paquetes, capas, datasets, mapa, leer_directorio(), cambios_archive
         )
+        if cambios:
+            actualizar_fuentes_odkn(sorted({gs for gs, _ in cambios}))
         if errores:
             print(f"errores Archive.org: {len(errores)}")
             return 1
@@ -276,6 +279,8 @@ def main() -> int:
             if mapa.loc[clave, "descripcion"]:
                 paquetes.at[indice, "descripcion"] = mapa.loc[clave, "descripcion"]
         guardar_local(capas, datasets, paquetes)
+        if cambios:
+            actualizar_fuentes_odkn(sorted({gs for gs, _ in cambios}))
         if errores_fuentes:
             return 1
     return 0

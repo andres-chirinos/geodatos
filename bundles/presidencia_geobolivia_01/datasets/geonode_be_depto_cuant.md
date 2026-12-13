@@ -1,0 +1,87 @@
+---
+type: "Dataset"
+title: "be_depto_cuant"
+description: "Capa vectorial geonode:be_depto_cuant de GeoBolivia en Presidencia archivada en Archive.org."
+tags:
+  - "dataset"
+  - "geodatos"
+  - "bolivia"
+  - "presidencia_geobolivia"
+  - "geoparquet"
+  - "TLP:CLEAR"
+sources:
+  - id: "archive"
+    resource: "https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_be_depto_cuant"
+    title: "Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_be_depto_cuant)"
+  - id: "metadata"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_be_depto_cuant/metadata.json"
+    title: "Metadatos de geonode:be_depto_cuant en geodatos"
+  - id: "datapackage"
+    resource: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_be_depto_cuant/datapackage.json"
+    title: "Descriptor Frictionless Data Package del dataset"
+generated:
+  by: "geodatos-odkn/0.1.0"
+  at: "2026-11-08T00:00:00Z"
+x-odkn:
+  class: "data"
+  labels:
+    pref_label:
+      es: "be_depto_cuant"
+    alt_label:
+      - "geonode:be_depto_cuant"
+      - "geodatosbolivia_presidencia_geobolivia_geonode_be_depto_cuant"
+  distributions:
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_be_depto_cuant/dataset.geoparquet"
+      media_type: "application/vnd.apache.parquet"
+      format: "geoparquet"
+      byte_size: 1734964
+      sha256: "1a0f5ee1ae32469ecf06959a1776a870e54ff0c787886c14e8eaa4061518f0d8"
+    - ref: "https://archive.org/download/geodatosbolivia_presidencia_geobolivia_geonode_be_depto_cuant/dataset.geojson"
+      media_type: "application/geo+json"
+      format: "geojson"
+      byte_size: 5075683
+  lineage:
+    - relation: "prov:wasDerivedFrom"
+      path: "/services/presidencia_geobolivia.md"
+  relations:
+    - predicate: "dct:spatial"
+      ref: "wikidata:Q750"
+    - predicate: "dcat:theme"
+      ref: "geodatos:catalogo/concepts/datos-geograficos-bolivia"
+  metadata:
+    - standard: "stac/1.1.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_be_depto_cuant/collection.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+    - standard: "datapackage/2.0"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_be_depto_cuant/datapackage.json"
+      format: "application/json"
+      publisher:
+        name: "GeoBolivia en Presidencia"
+  contracts:
+    - standard: "tableschema/datapackage"
+      ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_be_depto_cuant/datapackage.json"
+      format: "application/json"
+  coverage:
+    spatial_bbox: [-69.644825, -22.906568, -57.454433, -9.669631]
+---
+
+# be_depto_cuant
+
+Capa vectorial geonode:be_depto_cuant de GeoBolivia en Presidencia archivada en Archive.org.
+
+## Ficha técnica
+
+- **Capa original:** `geonode:be_depto_cuant`[^metadata]
+- **Fuente:** [GeoBolivia en Presidencia](../services/presidencia_geobolivia.md)
+- **Ítem Archive.org:** [`geodatosbolivia_presidencia_geobolivia_geonode_be_depto_cuant`](https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_be_depto_cuant)[^archive]
+- **Fecha de archivado:** `2026-11-08`
+- **EPSG declarado:** `EPSG:4326`
+- **Número de entidades:** 9
+- **Extensión WGS84:** `[-69.644825, -22.906568, -57.454433, -9.669631]`
+- **Esquema tabular (Data Package):** `https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_be_depto_cuant/datapackage.json`[^datapackage]
+
+[^archive]: Ítem archivado en Archive.org (geodatosbolivia_presidencia_geobolivia_geonode_be_depto_cuant) (`https://archive.org/details/geodatosbolivia_presidencia_geobolivia_geonode_be_depto_cuant`).
+[^metadata]: Metadatos de geonode:be_depto_cuant en geodatos (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_be_depto_cuant/metadata.json`).
+[^datapackage]: Descriptor Frictionless Data Package del dataset (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/geonode_be_depto_cuant/datapackage.json`).

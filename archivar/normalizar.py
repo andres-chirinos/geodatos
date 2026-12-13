@@ -55,6 +55,7 @@ from archivar.actualizar import (  # noqa: E402
     rutas_publicacion,
     texto_o_vacio,
 )
+from archivar.catalogo_odkn import actualizar_fuente_odkn  # noqa: E402
 from archivar.crs import extensiones_validas_por_geoserver, inferir_crs, limites_de_geoparquet  # noqa: E402
 from archivar.geoparquet import (  # noqa: E402
     bbox_lonlat_valido,
@@ -299,6 +300,7 @@ def normalizar_uno(
             )
             guardados = [PAQUETES, rutas["datapackage"], rutas["collection"]]
             guardados += actualizar_catalogos(rutas["base"].parent)
+            guardados += actualizar_fuente_odkn(fila.geoserver)
             if omision_pmtiles:
                 registrar_omitido(fila.geoserver, fila.nombre, "pmtiles", omision_pmtiles)
                 guardados.append(OMITIDOS)

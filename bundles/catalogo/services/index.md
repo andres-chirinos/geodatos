@@ -1,0 +1,54 @@
+# Servicios OGC de Bolivia (52)
+
+- [GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra (`abt.geo`)](abt_geo.md) — 654 datasets archivados
+- [Observatorio de Frutos Amazónicos de la Asociación Boliviana Para la Investigación y Conservación de Ecosistemas Andino Amazónicos (ACEAA - Conservación Amazónica) (`aceaa.frutos_amazonicos`)](aceaa_frutos_amazonicos.md) — 0 datasets archivados
+- [Sistema de información de plantas de generación distribuida de la Autoridad de Fiscalización de Electricidad y Energía Nuclear (`aetn.generacion_distribuida`)](aetn_generacion_distribuida.md) — 0 datasets archivados
+- [Mapas de la Autoridad de Fiscalización de Electricidad y Energía Nuclear (`aetn.mapas`)](aetn_mapas.md) — 5 datasets archivados
+- [Geoportal Binacional de la Autoridad Binacional del Sistema Hídrico del Lago Titicaca, Río Desaguadero, Lago Poopó, Salar de Coipasa (ALT) (`alt.geoportal`)](alt_geoportal.md) — 0 datasets archivados
+- [GeoServer de la consultora Bits.bo (`bits.bo`)](bits_bo.md) — 0 datasets archivados
+- [Sistema de Catastro del Gobierno Autónomo Municipal de Cobija (`cobija.siscat`)](cobija_siscat.md) — 15 datasets archivados
+- [Geoportal del Gobierno Municipal de Colcapirhua (`colcapirhua.geoportal`)](colcapirhua_geoportal.md) — 28 datasets archivados
+- [Geoserver del Gobierno Autónomo Municipal de El Alto (`elalto.geoserver`)](elalto_geoserver.md) — 0 datasets archivados
+- [GeoBolivia (`geobolivia`)](geobolivia.md) — 0 datasets archivados
+- [Sistema de información hídrico ambiental implementado por la Cooperación Alemana (`giz.sigil`)](giz_sigil.md) — 0 datasets archivados
+- [Catálogo GEO-IDEE del Instituto Geográfico Militar (IGM) (`igm.geoidee`)](igm_geoidee.md) — 0 datasets archivados
+- [Catálogo de la Infraestructura de Datos Espaciales (IDE) del Instituto Geográfico Militar (IGM) (`igm.ide`)](igm_ide.md) — 0 datasets archivados
+- [Sistema GeoAgro del Instituto Nacional de Estadística (`ine.geoagro`)](ine_geoagro.md) — 0 datasets archivados
+- [Infraestructura de Datos Geoestadísticos del INE (`ine.idg`)](ine_idg.md) — 330 datasets archivados
+- [GeoServer del Instituto Nacional de Innovación Agropecuaria y Forestal (`iniaf.geo`)](iniaf_geo.md) — 31 datasets archivados
+- [Sistema Nacional de Catastro Rural Ambiental (SINACAR) del Instituto Nacional de Reforma Agraria (INRA) (`inra.sinacar`)](inra_sinacar.md) — 27 datasets archivados
+- [Infraestructura de Datos Espaciales del Gobierno Autónomo Municipal de La Paz (`lapaz.ide`)](lapaz_ide.md) — 0 datasets archivados
+- [Atlas de riesgo del Gobierno Autónomo Municipal de La Paz (`lapaz.sigravgeo`)](lapaz_sigravgeo.md) — 0 datasets archivados
+- [Sistema de Información Territorial del Gobierno Autónomo Municipal de La Paz (`lapaz.sit`)](lapaz_sit.md) — 308 datasets archivados
+- [Sistema de Información Territorial del Gobierno Autónomo Municipal de La Paz (alternativo) (`lapaz.sit_alt`)](lapaz_sit_alt.md) — 413 datasets archivados
+- [Servicio de Seguimiento Estratégico Municipal del Gobierno Autónomo Municipal de La Paz (`lapaz.ssem`)](lapaz_ssem.md) — 109 datasets archivados
+- [MapBiomas (`mapbiomas`)](mapbiomas.md) — 223 datasets archivados
+- [Sistema Integrado de Información Productiva (SIIP) del Ministerio de Desarrollo Productivo y Economía Plural (`mdpyep.siip`)](mdpyep_siip.md) — 0 datasets archivados
+- [Sistema Territorial de Apoyo a la Producción (SITAP) del Ministerio de Desarrollo Productivo y Economía Plural (`mdpyep.sitap`)](mdpyep_sitap.md) — 275 datasets archivados
+- [Geovisor para Unidades de Gestión de Riesgo al Cambio Climático del Observatorio Agroambiental y Productivo del Ministerio de Desarrollo Rural y Tierras (MDRyT) (`mdryt.geougrcc`)](mdryt_geougrcc.md) — 0 datasets archivados
+- [Geovisor del Observatorio Agroambiental y Productivo del Ministerio de Desarrollo Rural y Tierras (MDRyT) (`mdryt.observatorioagro`)](mdryt_observatorioagro.md) — 164 datasets archivados
+- [Geoportal del Sistema Único de Información de la Tierra (SUNIT) del Ministerio de Desarrollo Rural y Tierras (MDRyT) (`mdryt.sunit`)](mdryt_sunit.md) — 0 datasets archivados
+- [Geoportal del Viceministerio de Electricidad y Energías Renovables (`mhe.geoportal`)](mhe_geoportal.md) — 296 datasets archivados
+- [Sistema de Información Geográfica (SIG) del Viceministerio de Electricidad y Energías Renovables (`mhe.sigvmeea`)](mhe_sigvmeea.md) — 0 datasets archivados
+- [Sistema de Estadísticas e Indicadores Educativos (SEIE) del Ministerio de Educación (`minedu.seie`)](minedu_seie.md) — 6 datasets archivados
+- [SIG-VDS en Gobierno (`mingobierno.sigvds`)](mingobierno_sigvds.md) — 8 datasets archivados
+- [Geoserver del Ministerio de Planificación del Desarollo (`minplanifica`)](minplanifica.md) — 580 datasets archivados
+- [Sistema de la Dirección General de Gestión y Desarrollo Forestal (DGF) del Ministerio de Medio Ambiente y Agua (MMAyA) (`mmaya.dgf`)](mmaya_dgf.md) — 0 datasets archivados
+- [Sistema para la Gestión Integral de Recursos Hídricos desarrollado por la Oficina Internacional del Agua (OiEau) (`mmaya.oieau`)](mmaya_oieau.md) — 190 datasets archivados
+- [Infraestructura de Datos Espaciales del Sistema de Información Ambiental y de Recursos Hídricos (SIARH) (1) (`mmaya.siarh_1`)](mmaya_siarh_1.md) — 0 datasets archivados
+- [Infraestructura de Datos Espaciales del Sistema de Información Ambiental y de Recursos Hídricos (SIARH) (2) (`mmaya.siarh_2`)](mmaya_siarh_2.md) — 523 datasets archivados
+- [Sistema de Información Geográfica (SIG) del Ministerio de Medio Ambiente y Agua (MMAyA) (`mmaya.sig`)](mmaya_sig.md) — 0 datasets archivados
+- [Sistema de Monitoreo de La Madre Tierra y Cambio Climático del Ministerio de Medio Ambiente y Agua (MMAyA) (`mmaya.smtcc`)](mmaya_smtcc.md) — 16 datasets archivados
+- [Museo Nacional de Historia Natural (`mnhn.sipzofs`)](mnhn_sipzofs.md) — 0 datasets archivados
+- [Atlas de indicadores urbanos de la Política Nacional de Desarrollo Integral de Ciudades (PNDIC) alojado por el Ministerio de Obras Públicas, Servicios y Vivienda (`oopp.atlas_pndic`)](oopp_atlas_pndic.md) — 0 datasets archivados
+- [GeoBolivia en Planificación (`planificacion.geobolivia`)](planificacion_geobolivia.md) — 1268 datasets archivados
+- [Sistema GeoInfo del Ministerio de Planificación (`planificacion.geoinfo`)](planificacion_geoinfo.md) — 609 datasets archivados
+- [Sistema de Información y Monitoreo de Bosques del Ministerio de Planificación (`planificacion.simb`)](planificacion_simb.md) — 0 datasets archivados
+- [GeoBolivia en Presidencia (`presidencia.geobolivia`)](presidencia_geobolivia.md) — 1934 datasets archivados
+- [RAISG - AMA (`raisg.ama`)](raisg_ama.md) — 41 datasets archivados
+- [Sistema GeoAtlas del Servicio de Encausamiento de Aguas y Regularización del Río Piraí (SEARPI) (`searpi.geoatlas`)](searpi_geoatlas.md) — 0 datasets archivados
+- [Observatorio Nacional de Servicios Climáticos (ONSC) del Servicio Nacional de Meteorología e Hidrología (Senamhi) (`senamhi.onsc`)](senamhi_onsc.md) — 0 datasets archivados
+- [Catálogo IDESIG de Sergeomin (`sergeomin.idesig`)](sergeomin_idesig.md) — 41 datasets archivados
+- [SIG UDAPE (`udape.sig`)](udape_sig.md) — 10 datasets archivados
+- [Geoportal del Instituto de Investigaciones y Aplicaciones Geomáticas (IIAG) de la Universidad Mayor de San Andrés (UMSA) (`umsa.iiag`)](umsa_iiag.md) — 76 datasets archivados
+- [Instituto de Investigaciones Geograficas (IIGEO) de la Universidad Mayor de San Andrés (UMSA) (`umsa.iigeo`)](umsa_iigeo.md) — 0 datasets archivados

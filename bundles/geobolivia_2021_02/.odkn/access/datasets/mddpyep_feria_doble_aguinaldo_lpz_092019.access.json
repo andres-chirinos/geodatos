@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/mddpyep_feria_doble_aguinaldo_lpz_092019",
+  "resources": [
+    {
+      "id": "geojson",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/mddpyep.Feria_Doble_Aguinaldo_LPZ_092019/mddpyep:Feria_Doble_Aguinaldo_LPZ_092019.geojson",
+      "connector_id": "duckdb-tabular",
+      "capabilities": [
+        "spatial-bbox"
+      ],
+      "max_bytes_hint": 871
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/censo_2024_e_porcentaje_de_mujeres_en_edad_f_rtil_cuyo_parto_fue_atendido_por_personal_de_salud_calificado_seg_n_municipio_2024",
+  "resources": [
+    {
+      "id": "geoparquet",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://archive.org/download/geodatosbolivia_ine_idg_censo_2024_e_porcentaje_de_mujeres_en_edad_f_rtil_cuyo_parto_fu_64e9077c767d/dataset.geoparquet",
+      "connector_id": "duckdb-spatial",
+      "capabilities": [
+        "spatial-bbox",
+        "column-projection"
+      ],
+      "max_bytes_hint": 8055024,
+      "contract_ref": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/ine_idg/censo_2024_e_porcentaje_de_mujeres_en_edad_f_rtil_cuyo_parto_fue_atendido_por_personal_de_salud_calificado_seg_n_municipio_2024/datapackage.json"
+    }
+  ]
+}

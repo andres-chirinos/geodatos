@@ -1,6 +1,6 @@
 # Servicios OGC de Bolivia (52)
 
-- [GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra (`abt.geo`)](abt_geo.md) — 658 datasets archivados
+- [GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra (`abt.geo`)](abt_geo.md) — 659 datasets archivados
 - [Observatorio de Frutos Amazónicos de la Asociación Boliviana Para la Investigación y Conservación de Ecosistemas Andino Amazónicos (ACEAA - Conservación Amazónica) (`aceaa.frutos_amazonicos`)](aceaa_frutos_amazonicos.md) — 0 datasets archivados
 - [Sistema de información de plantas de generación distribuida de la Autoridad de Fiscalización de Electricidad y Energía Nuclear (`aetn.generacion_distribuida`)](aetn_generacion_distribuida.md) — 0 datasets archivados
 - [Mapas de la Autoridad de Fiscalización de Electricidad y Energía Nuclear (`aetn.mapas`)](aetn_mapas.md) — 5 datasets archivados

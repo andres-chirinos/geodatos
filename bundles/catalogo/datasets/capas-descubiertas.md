@@ -23,18 +23,18 @@ x-odkn:
   metadata:
     - standard: "datapackage/2.0"
       path: "/datasets/datapackage.json"
-      sha256: "f5adcb5d0ff10e62743d4f81565416691aade054ec381263982cf21e84542ff7"
+      sha256: "27bb5b82e927cb4b89d03829b0a47e300ae6e8c85d2fedbea3a5231d4c8a52b3"
       format: "application/json"
   contracts:
     - standard: "tableschema/datapackage"
       path: "/datasets/datapackage.json"
-      sha256: "f5adcb5d0ff10e62743d4f81565416691aade054ec381263982cf21e84542ff7"
+      sha256: "27bb5b82e927cb4b89d03829b0a47e300ae6e8c85d2fedbea3a5231d4c8a52b3"
       format: "application/json"
   distributions:
     - ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/descubrir/capas.csv"
       media_type: "text/csv"
       format: "csv"
-      byte_size: 4480403
+      byte_size: 4480895
   relations:
     - predicate: "dct:spatial"
       ref: "wikidata:Q750"
@@ -49,7 +49,7 @@ Registro maestro de capas WMS/WFS descubiertas en los geoservidores monitoreados
 El esquema físico de sus 13 columnas reside en `/datasets/datapackage.json` bajo el recurso `capas_descubiertas`.[^dp-indices]
 
 - **Ubicación en repositorio:** `descubrir/capas.csv`
-- **Tamaño actual:** 4,480,403 bytes
+- **Tamaño actual:** 4,480,895 bytes
 
 [^dp-indices]: Data Package de índices tabulares de geodatos (`/datasets/datapackage.json`).
 [^csv-repo]: Archivo CSV en repositorio (descubrir/capas.csv) (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/descubrir/capas.csv`).

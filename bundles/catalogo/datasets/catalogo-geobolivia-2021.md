@@ -23,12 +23,12 @@ x-odkn:
   metadata:
     - standard: "datapackage/2.0"
       path: "/datasets/datapackage.json"
-      sha256: "27bb5b82e927cb4b89d03829b0a47e300ae6e8c85d2fedbea3a5231d4c8a52b3"
+      sha256: "cf13d71337d654f147417557648e924a2094c8ef5c06cfa79df8d8ef51bc94b9"
       format: "application/json"
   contracts:
     - standard: "tableschema/datapackage"
       path: "/datasets/datapackage.json"
-      sha256: "27bb5b82e927cb4b89d03829b0a47e300ae6e8c85d2fedbea3a5231d4c8a52b3"
+      sha256: "cf13d71337d654f147417557648e924a2094c8ef5c06cfa79df8d8ef51bc94b9"
       format: "application/json"
   distributions:
     - ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/geobolivia_2021/catalogo.csv"

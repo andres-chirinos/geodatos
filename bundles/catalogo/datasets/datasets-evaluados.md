@@ -23,18 +23,18 @@ x-odkn:
   metadata:
     - standard: "datapackage/2.0"
       path: "/datasets/datapackage.json"
-      sha256: "27bb5b82e927cb4b89d03829b0a47e300ae6e8c85d2fedbea3a5231d4c8a52b3"
+      sha256: "cf13d71337d654f147417557648e924a2094c8ef5c06cfa79df8d8ef51bc94b9"
       format: "application/json"
   contracts:
     - standard: "tableschema/datapackage"
       path: "/datasets/datapackage.json"
-      sha256: "27bb5b82e927cb4b89d03829b0a47e300ae6e8c85d2fedbea3a5231d4c8a52b3"
+      sha256: "cf13d71337d654f147417557648e924a2094c8ef5c06cfa79df8d8ef51bc94b9"
       format: "application/json"
   distributions:
     - ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/evaluar/datasets.csv"
       media_type: "text/csv"
       format: "csv"
-      byte_size: 2912146
+      byte_size: 2912165
   relations:
     - predicate: "dct:spatial"
       ref: "wikidata:Q750"
@@ -49,7 +49,7 @@ Estado de evaluación, disponibilidad WFS, conteo de errores y prioridad de arch
 El esquema físico de sus 15 columnas reside en `/datasets/datapackage.json` bajo el recurso `datasets_evaluados`.[^dp-indices]
 
 - **Ubicación en repositorio:** `evaluar/datasets.csv`
-- **Tamaño actual:** 2,912,146 bytes
+- **Tamaño actual:** 2,912,165 bytes
 
 [^dp-indices]: Data Package de índices tabulares de geodatos (`/datasets/datapackage.json`).
 [^csv-repo]: Archivo CSV en repositorio (evaluar/datasets.csv) (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/evaluar/datasets.csv`).

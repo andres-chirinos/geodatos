@@ -2,4 +2,4 @@
 
 ## 2026-12-13
 
-- Sincronizado hub federado `catalogo` con 52 servicios OGC, 40 bundles hermanos y 9,432 datasets archivados.
+- Sincronizado hub federado `catalogo` con 52 servicios OGC, 40 bundles hermanos y 9,433 datasets archivados.

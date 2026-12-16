@@ -22368,3 +22368,5 @@ abt.geo,abt:import_poly_plant_02_8649,2026-12-16T17:37:16-04:00,,,running,
 abt.geo,abt:import_poly_plant_02_8649,2026-12-16T17:37:16-04:00,2026-12-16T17:37:23-04:00,6.328,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 abt.geo,abt:import_poly_plant_02_8648,2026-12-16T17:37:27-04:00,,,running,
 abt.geo,abt:import_poly_plant_02_8648,2026-12-16T17:37:27-04:00,2026-12-16T17:37:33-04:00,5.784,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+abt.geo,abt:import_poly_plant_02_8649,2026-12-16T17:37:37-04:00,,,running,
+abt.geo,abt:import_poly_plant_02_8649,2026-12-16T17:37:37-04:00,2026-12-16T17:37:43-04:00,5.647,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

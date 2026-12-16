@@ -22230,3 +22230,5 @@ abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:00-04:00,,,running,
 abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:00-04:00,2026-12-16T04:58:05-04:00,5.14,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:09-04:00,,,running,
 abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:09-04:00,2026-12-16T04:58:12-04:00,3.12,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:17-04:00,,,running,
+abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:17-04:00,2026-12-16T04:58:22-04:00,5.401,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

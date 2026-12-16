@@ -22254,3 +22254,5 @@ abt.geo,abt:import_abt360_rodales_epsg4326_8518,2026-12-16T04:59:47-04:00,,,runn
 abt.geo,abt:import_abt360_rodales_epsg4326_8518,2026-12-16T04:59:47-04:00,2026-12-16T04:59:52-04:00,5.475,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 abt.geo,abt:import_abt360_rodales_epsg4326_8518,2026-12-16T04:59:56-04:00,,,running,
 abt.geo,abt:import_abt360_rodales_epsg4326_8518,2026-12-16T04:59:56-04:00,2026-12-16T05:00:00-04:00,3.553,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+abt.geo,abt:import_abt360_rodales_epsg4326_8518,2026-12-16T05:00:04-04:00,,,running,
+abt.geo,abt:import_abt360_rodales_epsg4326_8518,2026-12-16T05:00:04-04:00,2026-12-16T05:00:10-04:00,5.388,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

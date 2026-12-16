@@ -22302,3 +22302,5 @@ abt.geo,abt:predio_e46115f1,2026-12-16T05:03:37-04:00,,,running,
 abt.geo,abt:predio_e46115f1,2026-12-16T05:03:37-04:00,2026-12-16T05:03:43-04:00,6.048,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 abt.geo,abt:predio_e46115f1,2026-12-16T05:03:47-04:00,,,running,
 abt.geo,abt:predio_e46115f1,2026-12-16T05:03:47-04:00,2026-12-16T05:03:51-04:00,3.658,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+abt.geo,abt:predio_e46115f1,2026-12-16T05:03:55-04:00,,,running,
+abt.geo,abt:predio_e46115f1,2026-12-16T05:03:55-04:00,2026-12-16T05:04:02-04:00,6.924,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

@@ -22222,3 +22222,5 @@ abt.geo,abt:predio_6d7424e0,2026-12-16T04:57:25-04:00,,,running,
 abt.geo,abt:predio_6d7424e0,2026-12-16T04:57:25-04:00,2026-12-16T04:57:30-04:00,5.1,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 abt.geo,abt:predio_c6a33e06,2026-12-16T04:57:34-04:00,,,running,
 abt.geo,abt:predio_c6a33e06,2026-12-16T04:57:34-04:00,2026-12-16T04:57:38-04:00,3.849,error,Expecting value: line 1 column 1 (char 0)
+abt.geo,abt:predio_6d7424e0,2026-12-16T04:57:42-04:00,,,running,
+abt.geo,abt:predio_6d7424e0,2026-12-16T04:57:42-04:00,2026-12-16T04:57:47-04:00,5.495,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

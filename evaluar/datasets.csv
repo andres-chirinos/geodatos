@@ -269,7 +269,7 @@ colcapirhua.geoportal,Urbanismo:lotesAprobados,Lotes Aprobados del Gobierno Auto
 colcapirhua.geoportal,Urbanismo:lotesPh,Layer-Group type layer: Urbanismo:lotesPh,True,0,13954826.077183,0.000000,,,36,0,False,2026-12-15,,
 abt.geo,abt:predio_37668c4e,,True,0,0.000131,1.000000,813.000000,True,0,3,False,2026-12-15,2026-12-16,
 abt.geo,abt:predio_97ecfd76,,True,0,0.000021,1.000000,1041.000000,True,0,3,False,2026-12-15,2026-12-16,
-abt.geo,abt:predio_5d2eb726,,True,0,0.000037,1.000000,1210.000000,True,0,0,False,2026-12-15,,
+abt.geo,abt:predio_5d2eb726,,True,0,0.000037,1.000000,1210.000000,True,0,1,False,2026-12-15,2026-12-16,
 abt.geo,abt:predio_6d7424e0,,True,0,0.000002,1.000000,1494.000000,True,0,0,False,2026-12-15,,
 abt.geo,abt:predio_c6a33e06,,True,0,0.000002,1.000000,1494.000000,True,0,0,False,2026-12-15,,
 abt.geo,abt:import_shaperodal_8493,,True,0,0.000012,1.000000,2184.000000,True,0,0,False,2026-12-15,,

@@ -22228,3 +22228,5 @@ abt.geo,abt:predio_c6a33e06,2026-12-16T04:57:51-04:00,,,running,
 abt.geo,abt:predio_c6a33e06,2026-12-16T04:57:51-04:00,2026-12-16T04:57:55-04:00,3.865,error,Expecting value: line 1 column 1 (char 0)
 abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:00-04:00,,,running,
 abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:00-04:00,2026-12-16T04:58:05-04:00,5.14,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:09-04:00,,,running,
+abt.geo,abt:import_shaperodal_8493,2026-12-16T04:58:09-04:00,2026-12-16T04:58:12-04:00,3.12,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

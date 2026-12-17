@@ -22674,3 +22674,5 @@ abt.geo,abt:import_rodalp_8850,2026-12-17T10:23:42-04:00,,,running,
 abt.geo,abt:import_rodalp_8850,2026-12-17T10:23:42-04:00,2026-12-17T10:23:45-04:00,2.755,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 abt.geo,abt:import_rodalp_8850,2026-12-17T10:23:49-04:00,,,running,
 abt.geo,abt:import_rodalp_8850,2026-12-17T10:23:49-04:00,2026-12-17T10:23:54-04:00,5.012,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+abt.geo,abt:import_rodalp_8850,2026-12-17T10:23:58-04:00,,,running,
+abt.geo,abt:import_rodalp_8850,2026-12-17T10:23:58-04:00,2026-12-17T10:24:01-04:00,2.72,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

@@ -14,18 +14,18 @@ sources:
     title: "Data Package de clasificaciones controladas"
 generated:
   by: "geodatos-odkn/0.1.0"
-  at: "2026-12-13T00:00:00Z"
+  at: "2026-12-17T00:00:00Z"
 x-odkn:
   class: "data"
   metadata:
     - standard: "datapackage/2.0"
       path: "/classifications/datapackage.json"
-      sha256: "f5a18825cf891a29abbdabb829e94b50df4225fb107e9979741e3c8535e54a38"
+      sha256: "e2ab2f2a1a37e90af2db350357f8dbc7cd9698a77989793df891aa6476379b11"
       format: "application/json"
   contracts:
     - standard: "tableschema/datapackage"
       path: "/classifications/datapackage.json"
-      sha256: "f5a18825cf891a29abbdabb829e94b50df4225fb107e9979741e3c8535e54a38"
+      sha256: "e2ab2f2a1a37e90af2db350357f8dbc7cd9698a77989793df891aa6476379b11"
       format: "application/json"
   distributions:
     - path: "/classifications/sistemas_referencia_bolivia.csv"

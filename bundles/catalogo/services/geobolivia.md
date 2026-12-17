@@ -16,7 +16,7 @@ sources:
     title: "Endpoint OGC OWS de geobolivia"
 generated:
   by: "geodatos-odkn/0.1.0"
-  at: "2026-12-13T00:00:00Z"
+  at: "2026-12-17T00:00:00Z"
 x-odkn:
   class: "service"
   labels:

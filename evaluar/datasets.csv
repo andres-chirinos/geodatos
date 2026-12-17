@@ -355,7 +355,7 @@ abt.geo,abt:predio_e46115f1,,True,0,0.000493,1.000000,12571.000000,True,0,3,Fals
 abt.geo,abt:predio_311f37b0,,True,0,0.000055,3.000000,17342.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:predio_199c8263,,True,0,0.000090,5.000000,19352.000000,True,0,3,False,2026-12-15,2026-12-16,
 abt.geo,abt:import_rodalp_8766,,True,0,0.001292,18.000000,21503.000000,True,0,3,False,2026-12-17,2026-12-17,
-abt.geo,abt:import_rodalp_8822,,True,0,0.001599,19.000000,23157.000000,True,0,0,False,2026-12-17,,
+abt.geo,abt:import_rodalp_8822,,True,0,0.001599,19.000000,23157.000000,True,0,1,False,2026-12-17,2026-12-17,
 abt.geo,abt:import_rodalp_8776,,True,0,0.001042,21.000000,25011.000000,True,0,0,False,2026-12-17,,
 abt.geo,abt:predio_855680b3,,True,0,0.000022,4.000000,26643.000000,True,0,0,False,2026-12-17,,
 abt.geo,abt:import_rodalp_8830,,True,0,0.001296,22.000000,27570.000000,True,0,0,False,2026-12-17,,

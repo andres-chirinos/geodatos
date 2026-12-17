@@ -321,7 +321,7 @@ abt.geo,abt:predio_a0349b06,,True,0,0.001600,2.000000,2988.000000,True,0,3,False
 abt.geo,abt:import_polig_plts_8679,,True,0,0.000006,2.000000,3343.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:predio_209a9aad,,True,0,0.000015,2.000000,3434.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:import_aaaaaa_8726,,True,0,0.000017,3.000000,3508.000000,True,0,3,False,2026-12-17,2026-12-17,
-abt.geo,abt:import_actualizacion_tito_8736,,True,0,0.000001,2.000000,3513.000000,True,0,0,False,2026-12-17,,
+abt.geo,abt:import_actualizacion_tito_8736,,True,0,0.000001,2.000000,3513.000000,True,0,1,False,2026-12-17,2026-12-17,
 abt.geo,abt:import_abt360_rodales_epsg4326_8517,,True,0,0.000010,3.000000,3646.000000,True,0,3,False,2026-12-15,2026-12-16,
 abt.geo,abt:import_abt360_rodales_epsg4326_8518,,True,0,0.000010,3.000000,3835.000000,True,0,3,False,2026-12-15,2026-12-16,
 abt.geo,abt:predio_13932947,,True,0,0.001619,3.000000,3984.000000,True,0,0,False,2026-12-17,,

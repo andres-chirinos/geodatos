@@ -22578,3 +22578,5 @@ abt.geo,abt:import_actualizacion_tito_8736,2026-12-17T10:15:17-04:00,,,running,
 abt.geo,abt:import_actualizacion_tito_8736,2026-12-17T10:15:17-04:00,2026-12-17T10:15:23-04:00,5.757,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 abt.geo,abt:import_actualizacion_tito_8736,2026-12-17T10:15:27-04:00,,,running,
 abt.geo,abt:import_actualizacion_tito_8736,2026-12-17T10:15:27-04:00,2026-12-17T10:15:31-04:00,3.818,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+abt.geo,abt:import_actualizacion_tito_8736,2026-12-17T10:15:53-04:00,,,running,
+abt.geo,abt:import_actualizacion_tito_8736,2026-12-17T10:15:53-04:00,2026-12-17T10:15:58-04:00,5.267,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

@@ -22750,3 +22750,5 @@ abt.geo,abt:import_rodal_8917,2026-12-18T09:43:02-04:00,,,running,
 abt.geo,abt:import_rodal_8917,2026-12-18T09:43:02-04:00,2026-12-18T09:43:05-04:00,3.211,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 abt.geo,abt:import_rodal_8926,2026-12-18T09:43:09-04:00,,,running,
 abt.geo,abt:import_rodal_8926,2026-12-18T09:43:09-04:00,2026-12-18T09:43:14-04:00,4.707,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+abt.geo,abt:import_rodal_8926,2026-12-18T09:43:18-04:00,,,running,
+abt.geo,abt:import_rodal_8926,2026-12-18T09:43:18-04:00,2026-12-18T09:43:23-04:00,5.554,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

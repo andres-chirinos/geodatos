@@ -22940,3 +22940,5 @@ presidencia.geobolivia,geonode:insa_muni_seguro2012_2014,2026-12-19T09:30:48-04:
 presidencia.geobolivia,geonode:insa_muni_seguro2012_2014,2026-12-19T09:30:48-04:00,2026-12-19T09:31:11-04:00,23.591,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:insa_muni_seguro2012_2014,2026-12-19T09:31:15-04:00,,,running,
 presidencia.geobolivia,geonode:insa_muni_seguro2012_2014,2026-12-19T09:31:15-04:00,2026-12-19T09:31:38-04:00,23.05,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2016,2026-12-19T09:31:42-04:00,,,running,
+presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2016,2026-12-19T09:31:42-04:00,2026-12-19T09:32:19-04:00,36.703,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

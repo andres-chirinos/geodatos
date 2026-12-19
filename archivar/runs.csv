@@ -22822,3 +22822,5 @@ presidencia.geobolivia,geonode:recurrencia_municipal_de_sequias_2002_a_2026,2026
 presidencia.geobolivia,geonode:recurrencia_municipal_de_sequias_2002_a_2026,2026-12-19T09:01:39-04:00,2026-12-19T09:02:09-04:00,30.012,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:recurrencia_municipal_de_incendios_2002_a_2026,2026-12-19T09:02:14-04:00,,,running,
 presidencia.geobolivia,geonode:recurrencia_municipal_de_incendios_2002_a_2026,2026-12-19T09:02:14-04:00,2026-12-19T09:02:30-04:00,16.89,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:recurrencia_municipal_de_incendios_2002_a_2026,2026-12-19T09:02:35-04:00,,,running,
+presidencia.geobolivia,geonode:recurrencia_municipal_de_incendios_2002_a_2026,2026-12-19T09:02:35-04:00,2026-12-19T09:02:53-04:00,17.693,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

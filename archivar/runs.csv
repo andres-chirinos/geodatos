@@ -22994,3 +22994,5 @@ presidencia.geobolivia,geonode:cobertura_quemas_incendios_2018,2026-12-19T10:22:
 presidencia.geobolivia,geonode:cobertura_quemas_incendios_2018,2026-12-19T10:22:16-04:00,2026-12-19T10:23:54-04:00,98.672,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:cobertura_quemas_incendios_2018,2026-12-19T10:23:58-04:00,,,running,
 presidencia.geobolivia,geonode:cobertura_quemas_incendios_2018,2026-12-19T10:23:58-04:00,2026-12-19T10:25:30-04:00,91.547,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:cobertura_deforestacion_2021,2026-12-19T10:25:34-04:00,,,running,
+presidencia.geobolivia,geonode:cobertura_deforestacion_2021,2026-12-19T10:25:34-04:00,2026-12-19T10:28:11-04:00,157.146,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

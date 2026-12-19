@@ -22872,3 +22872,5 @@ presidencia.geobolivia,geonode:cobertura_degradacion_incendios_2019,2026-12-19T0
 presidencia.geobolivia,geonode:cobertura_degradacion_incendios_2019,2026-12-19T09:14:17-04:00,2026-12-19T09:14:33-04:00,16.725,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:cobertura_degradacion_incendios_2019,2026-12-19T09:14:38-04:00,,,running,
 presidencia.geobolivia,geonode:cobertura_degradacion_incendios_2019,2026-12-19T09:14:38-04:00,2026-12-19T09:14:50-04:00,12.743,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:cobertura_degradacion_incendios_2019,2026-12-19T09:14:55-04:00,,,running,
+presidencia.geobolivia,geonode:cobertura_degradacion_incendios_2019,2026-12-19T09:14:55-04:00,2026-12-19T09:15:08-04:00,13.501,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

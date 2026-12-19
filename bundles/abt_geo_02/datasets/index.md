@@ -1,6 +1,6 @@
 # Datasets — GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra (parte 02/02)
 
-Total en este bundle: 217 datasets.
+Total en este bundle: 218 datasets.
 
 - [predio_5f6dc581](abt_predio_5f6dc581.md) (`abt:predio_5f6dc581`)
 - [predio_639847bc](abt_predio_639847bc.md) (`abt:predio_639847bc`)
@@ -161,6 +161,7 @@ Total en este bundle: 217 datasets.
 - [predio_d530af2e](abt_predio_d530af2e.md) (`abt:predio_d530af2e`)
 - [predio_d54f9b54](abt_predio_d54f9b54.md) (`abt:predio_d54f9b54`)
 - [predio_d5a663ba](abt_predio_d5a663ba.md) (`abt:predio_d5a663ba`)
+- [predio_d60440df](abt_predio_d60440df.md) (`abt:predio_d60440df`)
 - [predio_d781ad4f](abt_predio_d781ad4f.md) (`abt:predio_d781ad4f`)
 - [predio_d9936593](abt_predio_d9936593.md) (`abt:predio_d9936593`)
 - [predio_dae7871c](abt_predio_dae7871c.md) (`abt:predio_dae7871c`)

@@ -54,7 +54,7 @@ Servicio institucional identificado como `abt.geo` en el inventario de geoservid
 
 - **Endpoint OWS:** `https://geo.abt.gob.bo/geoserver/ows` (HTTPS)[^ows]
 - **Servicios declarados:** WFS activo, WMS activo.
-- **Datasets archivados:** 217.
+- **Datasets archivados:** 218.
 - **Catálogo STAC:** [`catalog.json`](https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/catalog.json).
 
 [^directorio]: Directorio de geoservidores de Bolivia (descubrir/directorio.json) (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/descubrir/directorio.json`).

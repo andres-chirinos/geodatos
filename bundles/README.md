@@ -5,7 +5,7 @@ Este directorio contiene el catálogo federado de `geodatos` en formato [ODKN v0
 ## Resumen actual
 
 - **Bundles totales:** 41 (1 hub + 40 bundles hermanos)
-- **Datasets en bundles hermanos:** 9,440
+- **Datasets en bundles hermanos:** 9,441
 - **Registro máquina:** [`bundles.json`](bundles.json)
 
 ## Comandos
@@ -30,7 +30,7 @@ python3 -m archivar.catalogo_odkn pack --out dist/odkn
 | --- | --- | --- | --- | ---: | ---: |
 | [`catalogo`](catalogo/index.md) | hub | — | 1/1 | 4 | 196 |
 | [`abt_geo_01`](abt_geo_01/index.md) | provider | `abt.geo` | 1/2 | 450 | 1358 |
-| [`abt_geo_02`](abt_geo_02/index.md) | provider | `abt.geo` | 2/2 | 217 | 659 |
+| [`abt_geo_02`](abt_geo_02/index.md) | provider | `abt.geo` | 2/2 | 218 | 662 |
 | [`aetn_mapas`](aetn_mapas/index.md) | provider | `aetn.mapas` | 1/1 | 5 | 22 |
 | [`cobija_siscat`](cobija_siscat/index.md) | provider | `cobija.siscat` | 1/1 | 15 | 53 |
 | [`colcapirhua_geoportal`](colcapirhua_geoportal/index.md) | provider | `colcapirhua.geoportal` | 1/1 | 28 | 92 |

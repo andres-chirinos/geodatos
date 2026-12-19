@@ -2,4 +2,4 @@
 
 ## 2026-12-19
 
-- Generado bundle hermano `abt_geo_02` con 217 datasets de `abt.geo` (fragmento 2 de 2).
+- Generado bundle hermano `abt_geo_02` con 218 datasets de `abt.geo` (fragmento 2 de 2).

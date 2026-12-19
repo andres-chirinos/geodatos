@@ -394,7 +394,6 @@ abt.geo,abt:import_rodalp_8850,,True,0,0.000537,8.000000,10114.000000,True,0,3,F
 abt.geo,abt:import_rodalp_8803,,True,0,0.000052,8.000000,10133.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:import_shape_rodales_8503,,True,0,0.000035,6.000000,10778.000000,True,0,3,False,2026-12-15,2026-12-16,
 abt.geo,abt:predio_e46115f1,,True,0,0.000493,1.000000,12571.000000,True,0,3,False,2026-12-15,2026-12-16,
-abt.geo,abt:predio_92abbaa7,,True,0,0.000020,1.000000,17048.000000,True,0,0,False,2026-12-19,,
 abt.geo,abt:predio_311f37b0,,True,0,0.000055,3.000000,17342.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:predio_199c8263,,True,0,0.000090,5.000000,19352.000000,True,0,3,False,2026-12-15,2026-12-16,
 abt.geo,abt:predio_eedd3c88,,True,0,0.000039,1.000000,19766.000000,True,0,3,False,2026-12-18,2026-12-18,
@@ -4932,6 +4931,7 @@ abt.geo,abt:import_rodales_8974,,True,0,0.000005,2.000000,4742.000000,True,0,0,T
 abt.geo,abt:import_puma_rodal_8447,,True,0,0.000022,3.000000,5460.000000,True,0,0,True,2026-12-14,2026-12-13,2026-12-13
 abt.geo,abt:predio_d04ac3f1,,True,0,0.000043,2.000000,7085.000000,True,0,0,True,2026-12-14,2026-12-13,2026-12-13
 abt.geo,abt:predio_06b3e3f9,,True,0,0.000011,1.000000,9305.000000,True,0,0,True,2026-12-19,2026-12-19,2026-12-19
+abt.geo,abt:predio_92abbaa7,,True,0,0.000020,1.000000,17048.000000,True,0,0,True,2026-12-19,2026-12-19,2026-12-19
 sergeomin.idesig,limites:nombres_provincias,,True,0,132.969908,118.000000,26432.000000,True,0,0,True,2026-11-01,2026-11-05,2026-11-05
 sergeomin.idesig,limites:nombres_municipios,,True,0,149.326165,344.000000,76850.000000,True,0,0,True,2026-11-01,2026-11-05,2026-11-05
 sergeomin.idesig,volcanes:vole1msgm,,True,0,16.154149,293.000000,78055.000000,True,0,0,True,2026-11-01,2026-11-05,2026-11-05

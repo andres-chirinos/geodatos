@@ -5,7 +5,7 @@
   "base_uri_root": "https://andres-chirinos.github.io/geodatos/odkn/",
   "max_datasets_per_bundle": 450,
   "total_bundles": 41,
-  "total_datasets": 9439,
+  "total_datasets": 9440,
   "bundles": [
     {
       "id": "catalogo",
@@ -37,8 +37,8 @@
       "shard": 2,
       "total_shards": 2,
       "base_uri": "https://andres-chirinos.github.io/geodatos/odkn/abt_geo_02/",
-      "dataset_count": 216,
-      "file_count": 656
+      "dataset_count": 217,
+      "file_count": 659
     },
     {
       "id": "aetn_mapas",

@@ -86,7 +86,7 @@
       "path": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/evaluar/datasets.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 2932644,
+      "bytes": 2932663,
       "schema": {
         "fields": [
           {
@@ -173,7 +173,7 @@
       "path": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/paquetes.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 3645575,
+      "bytes": 3645739,
       "schema": {
         "fields": [
           {

@@ -377,7 +377,6 @@ abt.geo,abt:predio_a3223a10,,True,0,0.001627,3.000000,4129.000000,True,0,3,False
 abt.geo,abt:import_polig_plts_8460,,True,0,0.000323,3.000000,4654.000000,True,0,3,False,2026-12-14,2026-12-15,
 abt.geo,abt:import_rodalp_8835,,True,0,0.000145,3.000000,4723.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:import_polig_plts_8772,,True,0,0.000003,3.000000,4734.000000,True,0,3,False,2026-12-17,2026-12-17,
-abt.geo,abt:import_rodales_8974,,True,0,0.000005,2.000000,4742.000000,True,0,0,False,2026-12-19,,
 abt.geo,abt:import_rodales_8543,,True,0,0.000012,3.000000,4974.000000,True,0,3,False,2026-12-15,2026-12-16,
 abt.geo,abt:import_rodal_elio_8745,,True,0,0.000012,2.000000,4999.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:predio_e1b9379d,,True,0,0.000012,1.000000,5079.000000,True,0,3,False,2026-12-18,2026-12-18,
@@ -4930,6 +4929,7 @@ lapaz.sit_alt,movilidad:TrazosPermisoExcep,,True,0,0.028297,3.000000,1012.000000
 abt.geo,abt:import_rodal01_8998,,True,0,0.000001,1.000000,1736.000000,True,0,0,True,2026-12-19,2026-12-19,2026-12-19
 sergeomin.idesig,limites:nombres_departamentos,,True,0,82.227826,14.000000,3094.000000,True,0,0,True,2026-11-01,2026-11-05,2026-11-05
 abt.geo,abt:import_rodal02_9005,,True,0,0.000016,3.000000,4262.000000,True,0,0,True,2026-12-19,2026-12-19,2026-12-19
+abt.geo,abt:import_rodales_8974,,True,0,0.000005,2.000000,4742.000000,True,0,0,True,2026-12-19,2026-12-19,2026-12-19
 abt.geo,abt:import_puma_rodal_8447,,True,0,0.000022,3.000000,5460.000000,True,0,0,True,2026-12-14,2026-12-13,2026-12-13
 abt.geo,abt:predio_d04ac3f1,,True,0,0.000043,2.000000,7085.000000,True,0,0,True,2026-12-14,2026-12-13,2026-12-13
 sergeomin.idesig,limites:nombres_provincias,,True,0,132.969908,118.000000,26432.000000,True,0,0,True,2026-11-01,2026-11-05,2026-11-05

@@ -20,12 +20,12 @@ x-odkn:
   metadata:
     - standard: "datapackage/2.0"
       path: "/classifications/datapackage.json"
-      sha256: "4d2672f12f3aa72949688b4d38b8f079633dd2463775651ce94d1e910bd4a4de"
+      sha256: "48fb468fca5245eb66f51a8815f08370a4458856e64b738c806129b8799843fa"
       format: "application/json"
   contracts:
     - standard: "tableschema/datapackage"
       path: "/classifications/datapackage.json"
-      sha256: "4d2672f12f3aa72949688b4d38b8f079633dd2463775651ce94d1e910bd4a4de"
+      sha256: "48fb468fca5245eb66f51a8815f08370a4458856e64b738c806129b8799843fa"
       format: "application/json"
   distributions:
     - path: "/classifications/motivos_omision_normalizacion.csv"

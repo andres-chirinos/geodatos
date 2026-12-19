@@ -22966,3 +22966,5 @@ presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2023,2026-12-19T09:
 presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2023,2026-12-19T09:42:07-04:00,2026-12-19T09:42:57-04:00,49.795,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:cobertura_deforestacion_2020,2026-12-19T09:43:01-04:00,,,running,
 presidencia.geobolivia,geonode:cobertura_deforestacion_2020,2026-12-19T09:43:01-04:00,2026-12-19T09:44:54-04:00,113.441,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:cobertura_deforestacion_2020,2026-12-19T09:45:02-04:00,,,running,
+presidencia.geobolivia,geonode:cobertura_deforestacion_2020,2026-12-19T09:45:02-04:00,2026-12-19T09:46:58-04:00,115.568,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

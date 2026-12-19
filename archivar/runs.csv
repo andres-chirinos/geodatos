@@ -22834,3 +22834,5 @@ presidencia.geobolivia,geonode:recurrencia_municipal_de_inundaciones_2002_a_2026
 presidencia.geobolivia,geonode:recurrencia_municipal_de_inundaciones_2002_a_2026,2026-12-19T09:04:17-04:00,2026-12-19T09:04:39-04:00,21.742,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:recurrencia_municipal_granizadas_2002_a_2026,2026-12-19T09:04:43-04:00,,,running,
 presidencia.geobolivia,geonode:recurrencia_municipal_granizadas_2002_a_2026,2026-12-19T09:04:43-04:00,2026-12-19T09:05:05-04:00,22.98,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:recurrencia_municipal_granizadas_2002_a_2026,2026-12-19T09:05:10-04:00,,,running,
+presidencia.geobolivia,geonode:recurrencia_municipal_granizadas_2002_a_2026,2026-12-19T09:05:10-04:00,2026-12-19T09:05:34-04:00,24.016,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

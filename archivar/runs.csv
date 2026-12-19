@@ -22852,3 +22852,5 @@ presidencia.geobolivia,geonode:cobertura_deforestacion_2017,2026-12-19T09:10:08-
 presidencia.geobolivia,geonode:cobertura_deforestacion_2017,2026-12-19T09:10:08-04:00,2026-12-19T09:11:26-04:00,78.476,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:pmib,2026-12-19T09:11:30-04:00,,,running,
 presidencia.geobolivia,geonode:pmib,2026-12-19T09:11:30-04:00,2026-12-19T09:11:39-04:00,8.917,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:pmib,2026-12-19T09:11:43-04:00,,,running,
+presidencia.geobolivia,geonode:pmib,2026-12-19T09:11:43-04:00,2026-12-19T09:11:48-04:00,5.453,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

@@ -1,5 +1,5 @@
 # Registro de cambios — abt_geo_02
 
-## 2026-12-13
+## 2026-12-19
 
-- Generado bundle hermano `abt_geo_02` con 211 datasets de `abt.geo` (fragmento 2 de 2).
+- Generado bundle hermano `abt_geo_02` con 212 datasets de `abt.geo` (fragmento 2 de 2).

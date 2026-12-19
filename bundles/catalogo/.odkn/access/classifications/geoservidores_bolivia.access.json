@@ -11,7 +11,7 @@
       "capabilities": [
         "column-projection"
       ],
-      "max_bytes_hint": 9720
+      "max_bytes_hint": 9718
     }
   ]
 }

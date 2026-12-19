@@ -9,8 +9,8 @@
       "path": "geoservidores_bolivia.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 9720,
-      "hash": "sha256:13be6b2439fad81fe1cf3f96369ad4f2826a78227f11c6c86e232e6ee2bc6b90",
+      "bytes": 9718,
+      "hash": "sha256:324895bda8411c39fca5deaa13e6f7049378e05e4be7ac5fe0bcdab62cf33bd0",
       "schema": {
         "fields": [
           {

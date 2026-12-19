@@ -1,5 +1,5 @@
 # Registro de cambios — Catálogo Federado ODKN
 
-## 2026-12-17
+## 2026-12-19
 
-- Sincronizado hub federado `catalogo` con 52 servicios OGC, 40 bundles hermanos y 9,434 datasets archivados.
+- Sincronizado hub federado `catalogo` con 52 servicios OGC, 40 bundles hermanos y 9,435 datasets archivados.

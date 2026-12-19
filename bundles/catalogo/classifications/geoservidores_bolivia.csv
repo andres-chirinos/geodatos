@@ -1,5 +1,5 @@
 code,geoserver,label,ows,wms,wfs,publicado,datasets_archivados,bundles
-abt_geo,abt.geo,GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra,https://geo.abt.gob.bo/geoserver/ows,true,true,true,661,abt_geo_01;abt_geo_02
+abt_geo,abt.geo,GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra,https://geo.abt.gob.bo/geoserver/ows,true,true,true,662,abt_geo_01;abt_geo_02
 aceaa_frutos_amazonicos,aceaa.frutos_amazonicos,Observatorio de Frutos Amazónicos de la Asociación Boliviana Para la Investigación y Conservación de Ecosistemas Andino Amazónicos (ACEAA - Conservación Amazónica),https://geo.frutosamazonicos.org.bo/geoserver/ows,true,true,false,0,
 aetn_generacion_distribuida,aetn.generacion_distribuida,Sistema de información de plantas de generación distribuida de la Autoridad de Fiscalización de Electricidad y Energía Nuclear,https://rpx.aetn.gob.bo/geoserver/ows,false,false,false,0,
 aetn_mapas,aetn.mapas,Mapas de la Autoridad de Fiscalización de Electricidad y Energía Nuclear,https://mapas.aetn.gob.bo/geoserver/ows,false,false,true,5,aetn_mapas
@@ -43,7 +43,7 @@ oopp_atlas_pndic,oopp.atlas_pndic,"Atlas de indicadores urbanos de la Política 
 planificacion_geobolivia,planificacion.geobolivia,GeoBolivia en Planificación,https://geonode.planificacion.gob.bo/geoserver/ows,false,false,true,1268,planificacion_geobolivia_01;planificacion_geobolivia_02;planificacion_geobolivia_03
 planificacion_geoinfo,planificacion.geoinfo,Sistema GeoInfo del Ministerio de Planificación,https://geoinfo.planificacion.gob.bo/geoserver/ows,false,false,true,609,planificacion_geoinfo_01;planificacion_geoinfo_02
 planificacion_simb,planificacion.simb,Sistema de Información y Monitoreo de Bosques del Ministerio de Planificación,https://simb-geo.planificacion.gob.bo/geoserver/ows,false,false,false,0,
-presidencia_geobolivia,presidencia.geobolivia,GeoBolivia en Presidencia,https://geobolivia.presidencia.gob.bo/geoserver/ows,false,false,true,1934,presidencia_geobolivia_01;presidencia_geobolivia_02;presidencia_geobolivia_03;presidencia_geobolivia_04;presidencia_geobolivia_05
+presidencia_geobolivia,presidencia.geobolivia,GeoBolivia en Presidencia,https://geobolivia.presidencia.gob.bo/geoserver/ows,true,true,true,1934,presidencia_geobolivia_01;presidencia_geobolivia_02;presidencia_geobolivia_03;presidencia_geobolivia_04;presidencia_geobolivia_05
 raisg_ama,raisg.ama,RAISG - AMA,https://ama.raisg.org:8443/geoserver/ows,true,true,true,41,raisg_ama
 searpi_geoatlas,searpi.geoatlas,Sistema GeoAtlas del Servicio de Encausamiento de Aguas y Regularización del Río Piraí (SEARPI),https://geoatlas.searpi.gob.bo/geoserver/ows,false,false,false,0,
 senamhi_onsc,senamhi.onsc,Observatorio Nacional de Servicios Climáticos (ONSC) del Servicio Nacional de Meteorología e Hidrología (Senamhi),https://onsc.senamhi.gob.bo/geoserver/ows,false,false,false,0,

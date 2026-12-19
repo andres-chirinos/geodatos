@@ -18,7 +18,7 @@ sources:
     title: "Endpoint OGC OWS de abt.geo"
 generated:
   by: "geodatos-odkn/0.1.0"
-  at: "2026-12-13T00:00:00Z"
+  at: "2026-12-19T00:00:00Z"
 x-odkn:
   class: "service"
   labels:
@@ -54,7 +54,7 @@ Servicio institucional identificado como `abt.geo` en el inventario de geoservid
 
 - **Endpoint OWS:** `https://geo.abt.gob.bo/geoserver/ows` (HTTPS)[^ows]
 - **Servicios declarados:** WFS activo, WMS activo.
-- **Datasets archivados:** 211.
+- **Datasets archivados:** 212.
 - **Catálogo STAC:** [`catalog.json`](https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/abt_geo/catalog.json).
 
 [^directorio]: Directorio de geoservidores de Bolivia (descubrir/directorio.json) (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/descubrir/directorio.json`).

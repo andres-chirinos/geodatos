@@ -101,8 +101,11 @@ planificacion.geoinfo,infospie:layer_rios_secundarios_mgraz,2686174042,2026-04-1
 presidencia.geobolivia,geonode:Cobertura_De_bosques_2022,4106417866,2026-12-19,bytes_estimados>1000000000
 presidencia.geobolivia,geonode:cguadalquivir_cobertura_uso2015,119272605901,2026-08-30,bytes_estimados>1000000000
 presidencia.geobolivia,geonode:cobertura_quemas_e_incendios_2016_2019,826000000,2026-12-19,descarga_real>1000000000
+presidencia.geobolivia,geonode:cobertura_quemas_e_incendios_2020_2022,42223830806,2026-12-19,bytes_estimados>1000000000
 presidencia.geobolivia,geonode:cobertura_quemas_incendios_2019,244812800,2026-12-19,descarga_real>1000000000
 presidencia.geobolivia,geonode:cobertura_quemas_incendios_2019_2020,421717920,2026-12-19,descarga_real>1000000000
+presidencia.geobolivia,geonode:cobertura_quemas_incendios_2020,11875724177,2026-12-19,bytes_estimados>1000000000
+presidencia.geobolivia,geonode:cobertura_quemas_incendios_2023,1423717855,2026-12-19,bytes_estimados>1000000000
 presidencia.geobolivia,geonode:coberturauso2001,15886859733,2026-08-30,bytes_estimados>1000000000
 presidencia.geobolivia,geonode:exp_alt_pend_mancomunidad_jachacarangasyjachasuyopacajes,70524306580,2026-08-30,bytes_estimados>1000000000
 presidencia.geobolivia,geonode:exp_helada_curahuara,1019505011,2026-08-30,bytes_estimados>1000000000

@@ -7,6 +7,8 @@ tags:
   - "ogc"
   - "bolivia"
   - "TLP:CLEAR"
+  - "wfs"
+  - "wms"
 sources:
   - id: "directorio"
     resource: "/classifications/geoservidores_bolivia.csv"
@@ -16,7 +18,7 @@ sources:
     title: "Endpoint OGC OWS de presidencia.geobolivia"
 generated:
   by: "geodatos-odkn/0.1.0"
-  at: "2026-12-17T00:00:00Z"
+  at: "2026-12-19T00:00:00Z"
 x-odkn:
   class: "service"
   labels:
@@ -45,6 +47,11 @@ x-odkn:
       format: "application/json"
       publisher:
         name: "GeoBolivia en Presidencia"
+  contracts:
+    - standard: "ogc-wfs/1.0.0"
+      ref: "https://geobolivia.presidencia.gob.bo/geoserver/ows?service=WFS&request=GetCapabilities"
+    - standard: "ogc-wms/1.3.0"
+      ref: "https://geobolivia.presidencia.gob.bo/geoserver/ows?service=WMS&request=GetCapabilities"
 ---
 
 # GeoBolivia en Presidencia
@@ -54,7 +61,7 @@ Servicio institucional identificado como `presidencia.geobolivia` en el inventar
 ## Estado y capacidades
 
 - **Endpoint OWS:** `https://geobolivia.presidencia.gob.bo/geoserver/ows` (HTTPS)[^ows]
-- **Servicios declarados:** WFS inactivo, WMS inactivo.
+- **Servicios declarados:** WFS activo, WMS activo.
 - **Datasets archivados:** 1934.
 - **Bundles hermanos:** `geodatos:presidencia_geobolivia_01/`, `geodatos:presidencia_geobolivia_02/`, `geodatos:presidencia_geobolivia_03/`, `geodatos:presidencia_geobolivia_04/`, `geodatos:presidencia_geobolivia_05/`.
 - **Catálogo STAC:** [`catalog.json`](https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/publicados/presidencia_geobolivia/catalog.json).

@@ -1,7 +1,7 @@
 ---
 okf_version: "0.3"
 title: "GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra (parte 02/02)"
-description: "Bundle ODKN v0.4 / OKF v0.3 con 211 datasets archivados de abt.geo (GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra) (parte 02/02)."
+description: "Bundle ODKN v0.4 / OKF v0.3 con 212 datasets archivados de abt.geo (GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra) (parte 02/02)."
 license: "CC0-1.0"
 x-odkn:
   base_uri: "https://andres-chirinos.github.io/geodatos/odkn/abt_geo_02/"
@@ -18,10 +18,10 @@ x-odkn:
 
 # GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra (parte 02/02)
 
-Bundle ODKN v0.4 / OKF v0.3 con 211 datasets archivados de abt.geo (GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra) (parte 02/02).
+Bundle ODKN v0.4 / OKF v0.3 con 212 datasets archivados de abt.geo (GeoServer de la Autoridad de Fiscalización y Control Social de Bosques y Tierra) (parte 02/02).
 
 ## Navegación
 
 - [Servicio proveedor (abt.geo)](services/abt_geo.md)
-- [Índice de datasets (211)](datasets/index.md)
+- [Índice de datasets (212)](datasets/index.md)
 - [Catálogo federado raíz (`geodatos:catalogo/`)](https://andres-chirinos.github.io/geodatos/odkn/catalogo/)

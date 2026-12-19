@@ -9,7 +9,7 @@
       "path": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/descubrir/capas.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 4493456,
+      "bytes": 4482738,
       "schema": {
         "fields": [
           {
@@ -86,7 +86,7 @@
       "path": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/evaluar/datasets.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 2922497,
+      "bytes": 2932587,
       "schema": {
         "fields": [
           {
@@ -173,7 +173,7 @@
       "path": "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/paquetes.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 3644887,
+      "bytes": 3645049,
       "schema": {
         "fields": [
           {

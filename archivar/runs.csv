@@ -22856,3 +22856,5 @@ presidencia.geobolivia,geonode:pmib,2026-12-19T09:11:43-04:00,,,running,
 presidencia.geobolivia,geonode:pmib,2026-12-19T09:11:43-04:00,2026-12-19T09:11:48-04:00,5.453,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:pmib,2026-12-19T09:11:52-04:00,,,running,
 presidencia.geobolivia,geonode:pmib,2026-12-19T09:11:52-04:00,2026-12-19T09:12:00-04:00,7.623,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2021,2026-12-19T09:12:04-04:00,,,running,
+presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2021,2026-12-19T09:12:04-04:00,2026-12-19T09:12:25-04:00,21.359,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

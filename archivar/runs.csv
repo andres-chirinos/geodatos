@@ -22916,3 +22916,5 @@ presidencia.geobolivia,geonode:cobertura_defo_refo_2022_2024_pol,2026-12-19T09:2
 presidencia.geobolivia,geonode:cobertura_defo_refo_2022_2024_pol,2026-12-19T09:23:18-04:00,2026-12-19T09:23:43-04:00,25.086,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:cobertura_defo_refo_2022_2024_pol,2026-12-19T09:23:47-04:00,,,running,
 presidencia.geobolivia,geonode:cobertura_defo_refo_2022_2024_pol,2026-12-19T09:23:47-04:00,2026-12-19T09:24:05-04:00,18.416,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2020,2026-12-19T09:24:09-04:00,,,running,
+presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2020,2026-12-19T09:24:09-04:00,2026-12-19T09:24:37-04:00,27.295,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

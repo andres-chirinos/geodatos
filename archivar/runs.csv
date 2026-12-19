@@ -22906,3 +22906,5 @@ presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2018,2026-12-19T09:
 presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2018,2026-12-19T09:21:10-04:00,2026-12-19T09:21:10-04:00,0.228,error,Archive.org metadata devolvio estatus 502 para geodatosbolivia_presidencia_geobolivia_geonode_cobertura_degradacion_bosques_2018
 presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2017,2026-12-19T09:21:14-04:00,,,running,
 presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2017,2026-12-19T09:21:14-04:00,2026-12-19T09:21:44-04:00,30.275,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2017,2026-12-19T09:21:48-04:00,,,running,
+presidencia.geobolivia,geonode:cobertura_degradacion_bosques_2017,2026-12-19T09:21:48-04:00,2026-12-19T09:22:19-04:00,30.679,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

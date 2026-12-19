@@ -348,7 +348,6 @@ abt.geo,abt:predio_05c4b140,,True,0,0.002206,1.000000,1588.000000,True,0,3,False
 abt.geo,abt:import_khusillo_par_060_8793,,True,0,0.000001,1.000000,1698.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:import_polig_plt_8708,,True,0,0.000001,1.000000,1700.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:import_rodal_2_8714,,True,0,0.000003,1.000000,1713.000000,True,0,3,False,2026-12-17,2026-12-17,
-abt.geo,abt:import_rodal01_8998,,True,0,0.000001,1.000000,1736.000000,True,0,0,False,2026-12-19,,
 abt.geo,abt:import_polig_plt_8701,,True,0,0.000004,1.000000,1755.000000,True,0,3,False,2026-12-17,2026-12-17,
 abt.geo,abt:import_poly_plant_02_8648,,True,0,0.000010,1.000000,1993.000000,True,0,3,False,2026-12-16,2026-12-16,
 abt.geo,abt:import_poly_plant_02_8649,,True,0,0.000010,1.000000,1993.000000,True,0,3,False,2026-12-16,2026-12-16,
@@ -4929,6 +4928,7 @@ ine.idg,requerimiento:vivienda disperso 2024,vivienda disperso 2024,True,0,155.6
 ine.idg,requerimiento:poblacion disperso 2024,poblacion disperso 2024,True,0,155.629612,20868.000000,162849698.000000,True,0,0,True,2026-11-25,2026-11-25,2026-11-25
 abt.geo,abt:predio_b5bdb452,,True,0,0.000001,1.000000,492.000000,True,0,0,True,2026-12-19,2026-12-19,2026-12-19
 lapaz.sit_alt,movilidad:TrazosPermisoExcep,,True,0,0.028297,3.000000,1012.000000,True,0,0,True,2026-12-10,2026-12-10,2026-12-10
+abt.geo,abt:import_rodal01_8998,,True,0,0.000001,1.000000,1736.000000,True,0,0,True,2026-12-19,2026-12-19,2026-12-19
 sergeomin.idesig,limites:nombres_departamentos,,True,0,82.227826,14.000000,3094.000000,True,0,0,True,2026-11-01,2026-11-05,2026-11-05
 abt.geo,abt:import_puma_rodal_8447,,True,0,0.000022,3.000000,5460.000000,True,0,0,True,2026-12-14,2026-12-13,2026-12-13
 abt.geo,abt:predio_d04ac3f1,,True,0,0.000043,2.000000,7085.000000,True,0,0,True,2026-12-14,2026-12-13,2026-12-13

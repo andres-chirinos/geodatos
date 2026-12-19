@@ -23,18 +23,18 @@ x-odkn:
   metadata:
     - standard: "datapackage/2.0"
       path: "/datasets/datapackage.json"
-      sha256: "27a80dc56bb3495ff651ab82c95c499238d68c0fb0353cae592502af6ab9dc73"
+      sha256: "da5e1a3ae90d7e4fe7ff4b66305891f6598ce05e8ae54c8c9776ed2eab8b98bc"
       format: "application/json"
   contracts:
     - standard: "tableschema/datapackage"
       path: "/datasets/datapackage.json"
-      sha256: "27a80dc56bb3495ff651ab82c95c499238d68c0fb0353cae592502af6ab9dc73"
+      sha256: "da5e1a3ae90d7e4fe7ff4b66305891f6598ce05e8ae54c8c9776ed2eab8b98bc"
       format: "application/json"
   distributions:
     - ref: "https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/paquetes.csv"
       media_type: "text/csv"
       format: "csv"
-      byte_size: 3645224
+      byte_size: 3645400
   relations:
     - predicate: "dct:spatial"
       ref: "wikidata:Q750"
@@ -49,7 +49,7 @@ x-odkn:
 El esquema físico de sus 17 columnas reside en `/datasets/datapackage.json` bajo el recurso `paquetes_archivados`.[^dp-indices]
 
 - **Ubicación en repositorio:** `archivar/paquetes.csv`
-- **Tamaño actual:** 3,645,224 bytes
+- **Tamaño actual:** 3,645,400 bytes
 
 [^dp-indices]: Data Package de índices tabulares de geodatos (`/datasets/datapackage.json`).
 [^csv-repo]: Archivo CSV en repositorio (archivar/paquetes.csv) (`https://raw.githubusercontent.com/andres-chirinos/geodatos/master/archivar/paquetes.csv`).

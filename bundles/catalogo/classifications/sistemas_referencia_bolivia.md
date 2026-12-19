@@ -20,12 +20,12 @@ x-odkn:
   metadata:
     - standard: "datapackage/2.0"
       path: "/classifications/datapackage.json"
-      sha256: "8bf81c370d0d3f09a98595c8ef132c1d013f01f17c2796e2109c2be7d6eef6a6"
+      sha256: "4d2672f12f3aa72949688b4d38b8f079633dd2463775651ce94d1e910bd4a4de"
       format: "application/json"
   contracts:
     - standard: "tableschema/datapackage"
       path: "/classifications/datapackage.json"
-      sha256: "8bf81c370d0d3f09a98595c8ef132c1d013f01f17c2796e2109c2be7d6eef6a6"
+      sha256: "4d2672f12f3aa72949688b4d38b8f079633dd2463775651ce94d1e910bd4a4de"
       format: "application/json"
   distributions:
     - path: "/classifications/sistemas_referencia_bolivia.csv"

@@ -22840,3 +22840,5 @@ presidencia.geobolivia,geonode:recurrencia_municipal_granizadas_2002_a_2026,2026
 presidencia.geobolivia,geonode:recurrencia_municipal_granizadas_2002_a_2026,2026-12-19T09:05:38-04:00,2026-12-19T09:06:03-04:00,24.661,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
 presidencia.geobolivia,geonode:abc_red_vial_fundamental_2026,2026-12-19T09:06:07-04:00,,,running,
 presidencia.geobolivia,geonode:abc_red_vial_fundamental_2026,2026-12-19T09:06:07-04:00,2026-12-19T09:06:39-04:00,32.409,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+presidencia.geobolivia,geonode:abc_red_vial_fundamental_2026,2026-12-19T09:06:43-04:00,,,running,
+presidencia.geobolivia,geonode:abc_red_vial_fundamental_2026,2026-12-19T09:06:43-04:00,2026-12-19T09:07:03-04:00,19.827,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno

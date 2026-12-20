@@ -23040,3 +23040,5 @@ abt.geo,abt:predio_d60440df,2026-12-19T12:49:44-04:00,,,running,
 abt.geo,abt:predio_d60440df,2026-12-19T12:49:44-04:00,2026-12-19T12:49:55-04:00,11.203,ok,synced_from_archive_org
 abt.geo,abt:import_predio_normashp_9025,2026-12-20T09:05:08-04:00,,,running,
 abt.geo,abt:import_predio_normashp_9025,2026-12-20T09:05:08-04:00,2026-12-20T09:05:15-04:00,7.045,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
+abt.geo,abt:import_predio_normashp_9025,2026-12-20T09:05:19-04:00,,,running,
+abt.geo,abt:import_predio_normashp_9025,2026-12-20T09:05:19-04:00,2026-12-20T09:05:23-04:00,3.102,error,Faltan IA_ACCESS_KEY y/o IA_SECRET_KEY en el entorno
